@@ -1,0 +1,26 @@
+{
+  "parent": "secretfire:core_breakers",
+  "display": {
+    "icon": {
+      "id": "secretfire:geothermal_core"
+    },
+    "title": {
+      "translate": "advancements.secretfire.deep_caldera.title"
+    },
+    "description": {
+      "translate": "advancements.secretfire.deep_caldera.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "unlocked": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 180
+  }
+}

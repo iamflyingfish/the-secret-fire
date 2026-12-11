@@ -1,0 +1,39 @@
+{
+  "parent": "secretfire:planet9_biomes",
+  "display": {
+    "icon": {
+      "id": "secretfire:geothermal_vein_stone"
+    },
+    "title": {
+      "translate": "advancements.secretfire.caldera_discovery.title"
+    },
+    "description": {
+      "translate": "advancements.secretfire.caldera_discovery.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "entered_caldera": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "biomes": "secretfire:the_caldera"
+            }
+          }
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "experience": 100
+  }
+}

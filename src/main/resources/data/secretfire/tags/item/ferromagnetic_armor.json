@@ -1,0 +1,23 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:iron_helmet",
+    "minecraft:iron_chestplate",
+    "minecraft:iron_leggings",
+    "minecraft:iron_boots",
+    "minecraft:chainmail_helmet",
+    "minecraft:chainmail_chestplate",
+    "minecraft:chainmail_leggings",
+    "minecraft:chainmail_boots",
+    "minecraft:netherite_helmet",
+    "minecraft:netherite_chestplate",
+    "minecraft:netherite_leggings",
+    "minecraft:netherite_boots",
+    "secretfire:thermal_helmet",
+    "secretfire:thermal_chestplate",
+    "secretfire:thermal_leggings",
+    "secretfire:thermal_boots",
+    "secretfire:kinetic_boots",
+    "secretfire:singularity_aegis_chestplate"
+  ]
+}

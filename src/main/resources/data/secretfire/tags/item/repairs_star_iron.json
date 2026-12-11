@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "secretfire:pyrite_ingot",
+    "secretfire:iron_sulfide_plate",
+    "minecraft:netherite_ingot"
+  ]
+}

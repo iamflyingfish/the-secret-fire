@@ -1,0 +1,33 @@
+{
+  "parent": "secretfire:meteor_crater",
+  "display": {
+    "icon": {
+      "id": "secretfire:engineer_journal"
+    },
+    "title": {
+      "translate": "advancements.secretfire.engineer_journal.title"
+    },
+    "description": {
+      "translate": "advancements.secretfire.engineer_journal.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has_journal": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "secretfire:engineer_journal"
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "experience": 40
+  }
+}

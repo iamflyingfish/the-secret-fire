@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "OMO",
+    "MIM",
+    "OMO"
+  ],
+  "key": {
+    "O": "minecraft:crying_obsidian",
+    "M": "minecraft:magma_cream",
+    "I": "secretfire:star_iron_ingot"
+  },
+  "result": {
+    "count": 1,
+    "id": "secretfire:cinder_crest"
+  }
+}

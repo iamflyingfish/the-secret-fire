@@ -1,0 +1,96 @@
+{
+  "type": "secretfire:dead_earth",
+  "generator": {
+    "type": "minecraft:noise",
+    "biome_source": {
+      "type": "minecraft:multi_noise",
+      "biomes": [
+        {
+          "biome": "secretfire:dead_earth_wastes",
+          "parameters": {
+            "temperature": [-0.28, 0.28],
+            "humidity": [-1.0, 1.0],
+            "continentalness": 0.0,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "secretfire:frozen_methane_glaciers",
+          "parameters": {
+            "temperature": [-1.0, -0.28],
+            "humidity": [-1.0, 1.0],
+            "continentalness": 0.0,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "secretfire:the_caldera",
+          "parameters": {
+            "temperature": [0.58, 1.0],
+            "humidity": [-0.45, 0.45],
+            "continentalness": 0.0,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "secretfire:magnetic_canyons",
+          "parameters": {
+            "temperature": [0.28, 0.58],
+            "humidity": [-1.0, 0.0],
+            "continentalness": 0.0,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "secretfire:magnetic_canyons",
+          "parameters": {
+            "temperature": [0.58, 1.0],
+            "humidity": [-1.0, -0.45],
+            "continentalness": 0.0,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "secretfire:sulfur_ash_basins",
+          "parameters": {
+            "temperature": [0.28, 0.58],
+            "humidity": [0.0, 1.0],
+            "continentalness": 0.0,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "secretfire:sulfur_ash_basins",
+          "parameters": {
+            "temperature": [0.58, 1.0],
+            "humidity": [0.45, 1.0],
+            "continentalness": 0.0,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        }
+      ]
+    },
+    "settings": "secretfire:dead_earth"
+  }
+}

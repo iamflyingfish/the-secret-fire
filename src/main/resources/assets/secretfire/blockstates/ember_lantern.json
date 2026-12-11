@@ -1,0 +1,12 @@
+{
+  "variants": {
+    "charge_stage=0,waterlogged=false": { "model": "secretfire:block/ember_lantern_unlit" },
+    "charge_stage=0,waterlogged=true":  { "model": "secretfire:block/ember_lantern_unlit" },
+    "charge_stage=1,waterlogged=false": { "model": "secretfire:block/ember_lantern" },
+    "charge_stage=1,waterlogged=true":  { "model": "secretfire:block/ember_lantern" },
+    "charge_stage=2,waterlogged=false": { "model": "secretfire:block/ember_lantern" },
+    "charge_stage=2,waterlogged=true":  { "model": "secretfire:block/ember_lantern" },
+    "charge_stage=3,waterlogged=false": { "model": "secretfire:block/ember_lantern" },
+    "charge_stage=3,waterlogged=true":  { "model": "secretfire:block/ember_lantern" }
+  }
+}

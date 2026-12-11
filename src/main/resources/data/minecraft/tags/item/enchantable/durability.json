@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "secretfire:star_iron_sword",
+    "secretfire:cinder_greatsword",
+    "secretfire:thermic_cutter",
+    "secretfire:tectonic_maul",
+    "secretfire:thermal_helmet",
+    "secretfire:thermal_chestplate",
+    "secretfire:thermal_leggings",
+    "secretfire:thermal_boots",
+    "secretfire:kinetic_boots",
+    "secretfire:singularity_aegis_chestplate"
+  ]
+}

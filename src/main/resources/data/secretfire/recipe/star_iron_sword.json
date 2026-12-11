@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " I ",
+    " I ",
+    " B "
+  ],
+  "key": {
+    "I": "secretfire:star_iron_ingot",
+    "B": "minecraft:blaze_rod"
+  },
+  "result": {
+    "count": 1,
+    "id": "secretfire:star_iron_sword"
+  }
+}

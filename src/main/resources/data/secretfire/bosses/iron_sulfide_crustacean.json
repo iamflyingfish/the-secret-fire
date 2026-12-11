@@ -1,0 +1,53 @@
+{
+  "id": "iron_sulfide_crustacean",
+  "stats": {
+    "max_health": 34.0,
+    "move_speed": 0.16,
+    "turn_rate_deg": 12.0,
+    "front_armor_reduction": 0.58,
+    "exposed_weakspot_multiplier": 1.75,
+    "footstep_sound": "secretfire:crustacean_step",
+    "footstep_frames": [3, 9, 15, 21],
+    "shockwave_radius": 3.4
+  },
+  "attacks": [
+    {
+      "id": "pincer_snap",
+      "animation": "pincer_snap",
+      "duration_ticks": 22,
+      "windup_end": 10,
+      "strike_start": 11,
+      "strike_end": 16,
+      "forward_impulse": 0.58,
+      "hitbox_bone": "mandibles",
+      "hitbox_radius": 1.05,
+      "damage_multiplier": 1.0,
+      "camera_shake": 0.22,
+      "trail_color": "#EAB308",
+      "on_hit_next": "shell_slam",
+      "on_miss_recovery_ticks": 12,
+      "windup_sound": "secretfire:crustacean_creak",
+      "strike_sound": "secretfire:crustacean_warn",
+      "weakspot_hit_sound": "secretfire:cryo_crystal_chime"
+    },
+    {
+      "id": "shell_slam",
+      "animation": "defense_lock",
+      "duration_ticks": 24,
+      "windup_end": 8,
+      "strike_start": 9,
+      "strike_end": 14,
+      "forward_impulse": 0.0,
+      "hitbox_bone": "shell_main",
+      "hitbox_radius": 1.55,
+      "damage_multiplier": 1.15,
+      "camera_shake": 0.32,
+      "trail_color": "#CA8A04",
+      "on_hit_next": "",
+      "on_miss_recovery_ticks": 14,
+      "windup_sound": "secretfire:crustacean_hiss",
+      "strike_sound": "secretfire:crustacean_steam",
+      "weakspot_hit_sound": "secretfire:cryo_crystal_chime"
+    }
+  ]
+}

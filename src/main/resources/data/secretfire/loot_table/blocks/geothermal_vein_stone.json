@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "secretfire:geothermal_vein_stone"
+        }
+      ],
+      "rolls": 1.0
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "secretfire:thermonite_crystal",
+    "secretfire:pressure_crystal",
+    "secretfire:methane_shard",
+    "secretfire:cosmic_ice_shard"
+  ]
+}

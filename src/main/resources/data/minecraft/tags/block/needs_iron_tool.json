@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "secretfire:pyrite_ore",
+    "secretfire:thermonite_ore",
+    "secretfire:carbon_chondrite",
+    "secretfire:heavy_core_ore",
+    "secretfire:plated_iridium_panel",
+    "secretfire:chiseled_cryo_monolith"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "secretfire:raw_pyrite",
+    "secretfire:raw_pyrite",
+    "secretfire:meteoric_carbon",
+    "secretfire:methane_shard"
+  ],
+  "result": {
+    "id": "secretfire:pyrite_ingot",
+    "count": 2
+  }
+}

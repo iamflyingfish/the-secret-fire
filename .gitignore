@@ -1,0 +1,58 @@
+# gradle
+
+.gradle/
+build/
+out/
+classes/
+
+# eclipse
+
+*.launch
+
+# idea
+
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# vscode
+
+.settings/
+.vscode/
+bin/
+.classpath
+.project
+
+# macos
+
+*.DS_Store
+
+# fabric
+
+run/
+/shaders/
+
+# java
+
+*.log
+hs_err_*.log
+replay_*.log
+*.hprof
+*.jfr
+
+# local workspace tooling & archives
+.env
+.env.*
+CLAUDE.md
+GEMINI.md
+.agent/
+.agents/
+.claude/
+skills-lock.json
+backup/
+logs/
+model-assets/
+target/
+rust-core/target/
+**/__pycache__/

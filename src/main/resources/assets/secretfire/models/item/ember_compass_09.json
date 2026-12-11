@@ -1,0 +1,6 @@
+{
+  "parent": "secretfire:item/ember_compass_base",
+  "textures": {
+    "layer0": "secretfire:item/ember_compass_09"
+  }
+}

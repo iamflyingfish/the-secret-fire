@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "secretfire:pyroclastic_gland",
+    "secretfire:iron_sulfide_plate"
+  ],
+  "result": {
+    "count": 2,
+    "id": "secretfire:chemical_heat_pack"
+  }
+}

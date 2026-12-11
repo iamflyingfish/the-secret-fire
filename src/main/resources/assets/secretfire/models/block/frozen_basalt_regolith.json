@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "secretfire:block/frozen_basalt_regolith"
+  }
+}

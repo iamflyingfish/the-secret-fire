@@ -1,0 +1,10 @@
+{
+  "secretfire:wthit": {
+    "entrypoints": {
+      "common": "com.secretfire.compat.wthit.SecretFireWthitCommonPlugin",
+      "client": "com.secretfire.compat.wthit.SecretFireWthitClientPlugin"
+    },
+    "side": "*",
+    "required": []
+  }
+}

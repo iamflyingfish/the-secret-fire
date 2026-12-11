@@ -1,0 +1,26 @@
+{
+  "parent": "secretfire:deep_geothermal",
+  "display": {
+    "icon": {
+      "id": "secretfire:inscribed_tablet"
+    },
+    "title": {
+      "translate": "advancements.secretfire.basalt_tablets.title"
+    },
+    "description": {
+      "translate": "advancements.secretfire.basalt_tablets.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "unlocked": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 80
+  }
+}

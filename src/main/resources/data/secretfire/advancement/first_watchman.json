@@ -1,0 +1,26 @@
+{
+  "parent": "secretfire:surface_hearths",
+  "display": {
+    "icon": {
+      "id": "secretfire:seal_emblem"
+    },
+    "title": {
+      "translate": "advancements.secretfire.first_watchman.title"
+    },
+    "description": {
+      "translate": "advancements.secretfire.first_watchman.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "unlocked": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 150
+  }
+}

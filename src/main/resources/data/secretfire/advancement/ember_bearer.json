@@ -1,0 +1,23 @@
+{
+  "parent": "secretfire:meteor_crater",
+  "display": {
+    "icon": {
+      "id": "secretfire:ember_lantern"
+    },
+    "title": {
+      "translate": "advancements.secretfire.ember_bearer.title"
+    },
+    "description": {
+      "translate": "advancements.secretfire.ember_bearer.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "unlocked": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

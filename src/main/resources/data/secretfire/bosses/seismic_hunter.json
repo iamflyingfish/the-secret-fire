@@ -1,0 +1,53 @@
+{
+  "id": "seismic_hunter",
+  "stats": {
+    "max_health": 38.0,
+    "move_speed": 0.20,
+    "turn_rate_deg": 22.0,
+    "front_armor_reduction": 0.15,
+    "exposed_weakspot_multiplier": 1.75,
+    "footstep_sound": "secretfire:stalker_step",
+    "footstep_frames": [4, 14],
+    "shockwave_radius": 3.0
+  },
+  "attacks": [
+    {
+      "id": "echolocation_lock",
+      "animation": "alert",
+      "duration_ticks": 12,
+      "windup_end": 8,
+      "strike_start": 9,
+      "strike_end": 11,
+      "forward_impulse": 0.0,
+      "hitbox_bone": "head_sensor",
+      "hitbox_radius": 0.85,
+      "damage_multiplier": 0.5,
+      "camera_shake": 0.10,
+      "trail_color": "#38BDF8",
+      "on_hit_next": "predator_pounce",
+      "on_miss_recovery_ticks": 6,
+      "windup_sound": "secretfire:stalker_click",
+      "strike_sound": "secretfire:stalker_growl",
+      "weakspot_hit_sound": "secretfire:cryo_crystal_chime"
+    },
+    {
+      "id": "predator_pounce",
+      "animation": "pounce",
+      "duration_ticks": 28,
+      "windup_end": 10,
+      "strike_start": 11,
+      "strike_end": 18,
+      "forward_impulse": 0.68,
+      "hitbox_bone": "head",
+      "hitbox_radius": 1.15,
+      "damage_multiplier": 1.0,
+      "camera_shake": 0.28,
+      "trail_color": "#0EA5E9",
+      "on_hit_next": "",
+      "on_miss_recovery_ticks": 14,
+      "windup_sound": "secretfire:stalker_growl",
+      "strike_sound": "secretfire:stalker_pounce",
+      "weakspot_hit_sound": "secretfire:cryo_crystal_chime"
+    }
+  ]
+}

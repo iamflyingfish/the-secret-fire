@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " S ",
+    "PMP",
+    " S "
+  ],
+  "key": {
+    "S": "secretfire:sulfur_chunk",
+    "P": "secretfire:pyrite_ingot",
+    "M": "secretfire:methane_shard"
+  },
+  "result": {
+    "count": 2,
+    "id": "secretfire:chemical_heat_pack"
+  }
+}

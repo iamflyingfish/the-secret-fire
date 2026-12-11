@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "secretfire:block/thermonite_beacon_lamp"
+    }
+  }
+}

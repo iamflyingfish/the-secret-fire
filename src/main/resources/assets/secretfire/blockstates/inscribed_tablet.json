@@ -1,0 +1,32 @@
+{
+  "variants": {
+    "facing=north,tablet_id=0": { "model": "secretfire:block/inscribed_tablet" },
+    "facing=north,tablet_id=1": { "model": "secretfire:block/inscribed_tablet" },
+    "facing=north,tablet_id=2": { "model": "secretfire:block/inscribed_tablet" },
+    "facing=north,tablet_id=3": { "model": "secretfire:block/inscribed_tablet" },
+    "facing=north,tablet_id=4": { "model": "secretfire:block/inscribed_tablet" },
+    "facing=north,tablet_id=5": { "model": "secretfire:block/inscribed_tablet" },
+    "facing=north,tablet_id=6": { "model": "secretfire:block/inscribed_tablet" },
+    "facing=east,tablet_id=0": { "model": "secretfire:block/inscribed_tablet", "y": 90 },
+    "facing=east,tablet_id=1": { "model": "secretfire:block/inscribed_tablet", "y": 90 },
+    "facing=east,tablet_id=2": { "model": "secretfire:block/inscribed_tablet", "y": 90 },
+    "facing=east,tablet_id=3": { "model": "secretfire:block/inscribed_tablet", "y": 90 },
+    "facing=east,tablet_id=4": { "model": "secretfire:block/inscribed_tablet", "y": 90 },
+    "facing=east,tablet_id=5": { "model": "secretfire:block/inscribed_tablet", "y": 90 },
+    "facing=east,tablet_id=6": { "model": "secretfire:block/inscribed_tablet", "y": 90 },
+    "facing=south,tablet_id=0": { "model": "secretfire:block/inscribed_tablet", "y": 180 },
+    "facing=south,tablet_id=1": { "model": "secretfire:block/inscribed_tablet", "y": 180 },
+    "facing=south,tablet_id=2": { "model": "secretfire:block/inscribed_tablet", "y": 180 },
+    "facing=south,tablet_id=3": { "model": "secretfire:block/inscribed_tablet", "y": 180 },
+    "facing=south,tablet_id=4": { "model": "secretfire:block/inscribed_tablet", "y": 180 },
+    "facing=south,tablet_id=5": { "model": "secretfire:block/inscribed_tablet", "y": 180 },
+    "facing=south,tablet_id=6": { "model": "secretfire:block/inscribed_tablet", "y": 180 },
+    "facing=west,tablet_id=0": { "model": "secretfire:block/inscribed_tablet", "y": 270 },
+    "facing=west,tablet_id=1": { "model": "secretfire:block/inscribed_tablet", "y": 270 },
+    "facing=west,tablet_id=2": { "model": "secretfire:block/inscribed_tablet", "y": 270 },
+    "facing=west,tablet_id=3": { "model": "secretfire:block/inscribed_tablet", "y": 270 },
+    "facing=west,tablet_id=4": { "model": "secretfire:block/inscribed_tablet", "y": 270 },
+    "facing=west,tablet_id=5": { "model": "secretfire:block/inscribed_tablet", "y": 270 },
+    "facing=west,tablet_id=6": { "model": "secretfire:block/inscribed_tablet", "y": 270 }
+  }
+}

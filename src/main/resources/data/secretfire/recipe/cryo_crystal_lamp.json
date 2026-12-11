@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    " P ",
+    "CMC",
+    " P "
+  ],
+  "key": {
+    "P": "secretfire:pyrite_ingot",
+    "C": "secretfire:cosmic_ice_shard",
+    "M": "secretfire:methane_shard"
+  },
+  "result": {
+    "id": "secretfire:cryo_crystal_lamp",
+    "count": 2
+  }
+}

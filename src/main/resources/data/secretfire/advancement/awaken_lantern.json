@@ -1,0 +1,26 @@
+{
+  "parent": "secretfire:meteor_crater",
+  "display": {
+    "icon": {
+      "id": "secretfire:ember_lantern"
+    },
+    "title": {
+      "translate": "advancements.secretfire.awaken_lantern.title"
+    },
+    "description": {
+      "translate": "advancements.secretfire.awaken_lantern.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "unlocked": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 45
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "parent": "secretfire:basalt_tablets",
+  "display": {
+    "icon": {
+      "id": "secretfire:ancient_altar"
+    },
+    "title": {
+      "translate": "advancements.secretfire.surface_hearths.title"
+    },
+    "description": {
+      "translate": "advancements.secretfire.surface_hearths.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "unlocked": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 85
+  }
+}

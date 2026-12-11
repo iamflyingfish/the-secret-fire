@@ -1,0 +1,252 @@
+{
+  "parent": "minecraft:block/block",
+  "credit": "Secret Fire field heater, forged portable stove (lit)",
+  "texture_size": [16, 16],
+  "textures": {
+    "particle": "secretfire:block/field_heater_frame",
+    "frame": "secretfire:block/field_heater_frame",
+    "top": "secretfire:block/field_heater_top",
+    "core": "secretfire:block/field_heater_core_lit"
+  },
+  "elements": [
+    {
+      "name": "base_plinth",
+      "from": [1, 0, 1],
+      "to": [15, 2, 15],
+      "faces": {
+        "down": { "texture": "#frame", "uv": [1, 1, 15, 15], "cullface": "down" },
+        "up": { "texture": "#frame", "uv": [1, 1, 15, 15] },
+        "north": { "texture": "#frame", "uv": [1, 0, 15, 2], "cullface": "north" },
+        "south": { "texture": "#frame", "uv": [1, 0, 15, 2], "cullface": "south" },
+        "west": { "texture": "#frame", "uv": [1, 0, 15, 2], "cullface": "west" },
+        "east": { "texture": "#frame", "uv": [1, 0, 15, 2], "cullface": "east" }
+      }
+    },
+    {
+      "name": "corner_pillar_nw",
+      "from": [1, 2, 1],
+      "to": [3, 13, 3],
+      "faces": {
+        "down": { "texture": "#frame", "uv": [0, 0, 2, 2] },
+        "up": { "texture": "#frame", "uv": [0, 0, 2, 2] },
+        "north": { "texture": "#frame", "uv": [0, 3, 2, 14] },
+        "south": { "texture": "#frame", "uv": [0, 3, 2, 14] },
+        "west": { "texture": "#frame", "uv": [0, 3, 2, 14] },
+        "east": { "texture": "#frame", "uv": [0, 3, 2, 14] }
+      }
+    },
+    {
+      "name": "corner_pillar_ne",
+      "from": [13, 2, 1],
+      "to": [15, 13, 3],
+      "faces": {
+        "down": { "texture": "#frame", "uv": [14, 0, 16, 2] },
+        "up": { "texture": "#frame", "uv": [14, 0, 16, 2] },
+        "north": { "texture": "#frame", "uv": [14, 3, 16, 14] },
+        "south": { "texture": "#frame", "uv": [14, 3, 16, 14] },
+        "west": { "texture": "#frame", "uv": [14, 3, 16, 14] },
+        "east": { "texture": "#frame", "uv": [14, 3, 16, 14] }
+      }
+    },
+    {
+      "name": "corner_pillar_sw",
+      "from": [1, 2, 13],
+      "to": [3, 13, 15],
+      "faces": {
+        "down": { "texture": "#frame", "uv": [0, 14, 2, 16] },
+        "up": { "texture": "#frame", "uv": [0, 14, 2, 16] },
+        "north": { "texture": "#frame", "uv": [0, 3, 2, 14] },
+        "south": { "texture": "#frame", "uv": [0, 3, 2, 14] },
+        "west": { "texture": "#frame", "uv": [0, 3, 2, 14] },
+        "east": { "texture": "#frame", "uv": [0, 3, 2, 14] }
+      }
+    },
+    {
+      "name": "corner_pillar_se",
+      "from": [13, 2, 13],
+      "to": [15, 13, 15],
+      "faces": {
+        "down": { "texture": "#frame", "uv": [14, 14, 16, 16] },
+        "up": { "texture": "#frame", "uv": [14, 14, 16, 16] },
+        "north": { "texture": "#frame", "uv": [14, 3, 16, 14] },
+        "south": { "texture": "#frame", "uv": [14, 3, 16, 14] },
+        "west": { "texture": "#frame", "uv": [14, 3, 16, 14] },
+        "east": { "texture": "#frame", "uv": [14, 3, 16, 14] }
+      }
+    },
+    {
+      "name": "firebox_core",
+      "from": [3, 2, 3],
+      "to": [13, 13, 13],
+      "shade": false,
+      "faces": {
+        "down": { "texture": "#core", "uv": [3, 3, 13, 13] },
+        "up": { "texture": "#core", "uv": [3, 3, 13, 13] },
+        "north": { "texture": "#core", "uv": [3, 3, 13, 14] },
+        "south": { "texture": "#core", "uv": [3, 3, 13, 14] },
+        "west": { "texture": "#core", "uv": [3, 3, 13, 14] },
+        "east": { "texture": "#core", "uv": [3, 3, 13, 14] }
+      }
+    },
+    {
+      "name": "grate_north_a",
+      "from": [4, 2, 1.5],
+      "to": [5, 13, 2.5],
+      "faces": {
+        "north": { "texture": "#frame", "uv": [4, 3, 5, 14] },
+        "south": { "texture": "#frame", "uv": [4, 3, 5, 14] },
+        "west": { "texture": "#frame", "uv": [1, 3, 2, 14] },
+        "east": { "texture": "#frame", "uv": [2, 3, 3, 14] }
+      }
+    },
+    {
+      "name": "grate_north_b",
+      "from": [7.5, 2, 1.5],
+      "to": [8.5, 13, 2.5],
+      "faces": {
+        "north": { "texture": "#frame", "uv": [7, 3, 8, 14] },
+        "south": { "texture": "#frame", "uv": [7, 3, 8, 14] },
+        "west": { "texture": "#frame", "uv": [1, 3, 2, 14] },
+        "east": { "texture": "#frame", "uv": [2, 3, 3, 14] }
+      }
+    },
+    {
+      "name": "grate_north_c",
+      "from": [11, 2, 1.5],
+      "to": [12, 13, 2.5],
+      "faces": {
+        "north": { "texture": "#frame", "uv": [11, 3, 12, 14] },
+        "south": { "texture": "#frame", "uv": [11, 3, 12, 14] },
+        "west": { "texture": "#frame", "uv": [1, 3, 2, 14] },
+        "east": { "texture": "#frame", "uv": [2, 3, 3, 14] }
+      }
+    },
+    {
+      "name": "grate_south_a",
+      "from": [4, 2, 13.5],
+      "to": [5, 13, 14.5],
+      "faces": {
+        "north": { "texture": "#frame", "uv": [4, 3, 5, 14] },
+        "south": { "texture": "#frame", "uv": [4, 3, 5, 14] },
+        "west": { "texture": "#frame", "uv": [13, 3, 14, 14] },
+        "east": { "texture": "#frame", "uv": [14, 3, 15, 14] }
+      }
+    },
+    {
+      "name": "grate_south_b",
+      "from": [7.5, 2, 13.5],
+      "to": [8.5, 13, 14.5],
+      "faces": {
+        "north": { "texture": "#frame", "uv": [7, 3, 8, 14] },
+        "south": { "texture": "#frame", "uv": [7, 3, 8, 14] },
+        "west": { "texture": "#frame", "uv": [13, 3, 14, 14] },
+        "east": { "texture": "#frame", "uv": [14, 3, 15, 14] }
+      }
+    },
+    {
+      "name": "grate_south_c",
+      "from": [11, 2, 13.5],
+      "to": [12, 13, 14.5],
+      "faces": {
+        "north": { "texture": "#frame", "uv": [11, 3, 12, 14] },
+        "south": { "texture": "#frame", "uv": [11, 3, 12, 14] },
+        "west": { "texture": "#frame", "uv": [13, 3, 14, 14] },
+        "east": { "texture": "#frame", "uv": [14, 3, 15, 14] }
+      }
+    },
+    {
+      "name": "grate_west_a",
+      "from": [1.5, 2, 4],
+      "to": [2.5, 13, 5],
+      "faces": {
+        "north": { "texture": "#frame", "uv": [1, 3, 2, 14] },
+        "south": { "texture": "#frame", "uv": [1, 3, 2, 14] },
+        "west": { "texture": "#frame", "uv": [4, 3, 5, 14] },
+        "east": { "texture": "#frame", "uv": [5, 3, 6, 14] }
+      }
+    },
+    {
+      "name": "grate_west_b",
+      "from": [1.5, 2, 7.5],
+      "to": [2.5, 13, 8.5],
+      "faces": {
+        "north": { "texture": "#frame", "uv": [1, 3, 2, 14] },
+        "south": { "texture": "#frame", "uv": [1, 3, 2, 14] },
+        "west": { "texture": "#frame", "uv": [7, 3, 8, 14] },
+        "east": { "texture": "#frame", "uv": [8, 3, 9, 14] }
+      }
+    },
+    {
+      "name": "grate_west_c",
+      "from": [1.5, 2, 11],
+      "to": [2.5, 13, 12],
+      "faces": {
+        "north": { "texture": "#frame", "uv": [1, 3, 2, 14] },
+        "south": { "texture": "#frame", "uv": [1, 3, 2, 14] },
+        "west": { "texture": "#frame", "uv": [11, 3, 12, 14] },
+        "east": { "texture": "#frame", "uv": [12, 3, 13, 14] }
+      }
+    },
+    {
+      "name": "grate_east_a",
+      "from": [13.5, 2, 4],
+      "to": [14.5, 13, 5],
+      "faces": {
+        "north": { "texture": "#frame", "uv": [14, 3, 15, 14] },
+        "south": { "texture": "#frame", "uv": [14, 3, 15, 14] },
+        "west": { "texture": "#frame", "uv": [4, 3, 5, 14] },
+        "east": { "texture": "#frame", "uv": [5, 3, 6, 14] }
+      }
+    },
+    {
+      "name": "grate_east_b",
+      "from": [13.5, 2, 7.5],
+      "to": [14.5, 13, 8.5],
+      "faces": {
+        "north": { "texture": "#frame", "uv": [14, 3, 15, 14] },
+        "south": { "texture": "#frame", "uv": [14, 3, 15, 14] },
+        "west": { "texture": "#frame", "uv": [7, 3, 8, 14] },
+        "east": { "texture": "#frame", "uv": [8, 3, 9, 14] }
+      }
+    },
+    {
+      "name": "grate_east_c",
+      "from": [13.5, 2, 11],
+      "to": [14.5, 13, 12],
+      "faces": {
+        "north": { "texture": "#frame", "uv": [14, 3, 15, 14] },
+        "south": { "texture": "#frame", "uv": [14, 3, 15, 14] },
+        "west": { "texture": "#frame", "uv": [11, 3, 12, 14] },
+        "east": { "texture": "#frame", "uv": [12, 3, 13, 14] }
+      }
+    },
+    {
+      "name": "top_hood",
+      "from": [1, 13, 1],
+      "to": [15, 15, 15],
+      "faces": {
+        "down": { "texture": "#frame", "uv": [1, 1, 15, 15] },
+        "up": { "texture": "#frame", "uv": [1, 1, 15, 15] },
+        "north": { "texture": "#frame", "uv": [1, 13, 15, 15] },
+        "south": { "texture": "#frame", "uv": [1, 13, 15, 15] },
+        "west": { "texture": "#frame", "uv": [1, 13, 15, 15] },
+        "east": { "texture": "#frame", "uv": [1, 13, 15, 15] }
+      }
+    },
+    {
+      "name": "chimney_cap",
+      "from": [4, 15, 4],
+      "to": [12, 16, 12],
+      "shade": false,
+      "faces": {
+        "down": { "texture": "#top", "uv": [4, 4, 12, 12] },
+        "up": { "texture": "#top", "uv": [0, 0, 16, 16] },
+        "north": { "texture": "#top", "uv": [4, 4, 12, 12] },
+        "south": { "texture": "#top", "uv": [4, 4, 12, 12] },
+        "west": { "texture": "#top", "uv": [4, 4, 12, 12] },
+        "east": { "texture": "#top", "uv": [4, 4, 12, 12] }
+      }
+    }
+  ]
+}
+

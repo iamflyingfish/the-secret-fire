@@ -1,0 +1,125 @@
+{
+  "attributes": {
+    "minecraft:audio/background_music": {
+      "default": {
+        "max_delay": 4200,
+        "min_delay": 1600,
+        "sound": "secretfire:music_magnetic_drift"
+      }
+    },
+    "minecraft:gameplay/natural_mob_spawns": {
+      "argument": {
+        "spawn_costs": {
+          "secretfire:iron_sulfide_crustacean": {
+            "energy_budget": 0.14,
+            "charge": 0.85
+          },
+          "secretfire:ember_tick": {
+            "energy_budget": 0.12,
+            "charge": 0.6
+          },
+          "secretfire:basalt_back": {
+            "energy_budget": 0.12,
+            "charge": 0.9
+          }
+        },
+        "spawns_by_category": {
+          "monster": [
+            {
+              "type": "secretfire:iron_sulfide_crustacean",
+              "count": {
+                "type": "minecraft:uniform",
+                "min_inclusive": 1,
+                "max_inclusive": 2
+              },
+              "weight": 18
+            },
+            {
+              "type": "secretfire:ember_tick",
+              "count": {
+                "type": "minecraft:uniform",
+                "min_inclusive": 1,
+                "max_inclusive": 2
+              },
+              "weight": 20
+            },
+            {
+              "type": "secretfire:basalt_back",
+              "count": {
+                "type": "minecraft:uniform",
+                "min_inclusive": 1,
+                "max_inclusive": 1
+              },
+              "weight": 10
+            }
+          ]
+        }
+      },
+      "modifier": "overlay"
+    },
+    "minecraft:visual/ambient_particles": {
+      "argument": [
+        {
+          "particle": {
+            "type": "minecraft:ash"
+          },
+          "probability": 0.012
+        },
+        {
+          "particle": {
+            "type": "minecraft:crimson_spore"
+          },
+          "probability": 0.008
+        },
+        {
+          "particle": {
+            "type": "minecraft:small_flame"
+          },
+          "probability": 0.0018
+        }
+      ],
+      "modifier": "append"
+    },
+    "minecraft:visual/fog_color": "#3B1714",
+    "minecraft:visual/sky_color": "#180909"
+  },
+  "carvers": "minecraft:cave",
+  "downfall": 0.0,
+  "effects": {
+    "water_color": "#3A1510"
+  },
+  "features": [
+    [],
+    [],
+    [],
+    [],
+    [
+      "secretfire:dead_earth_surface_details",
+      "secretfire:ruined_causeway",
+      "secretfire:sunken_observatory",
+      "secretfire:buried_foundry",
+      "secretfire:orbital_probe_wreck",
+      "secretfire:subterranean_bunker",
+      "secretfire:ancient_monolith_ruins",
+      "secretfire:abandoned_mine_shaft_p9",
+      "secretfire:sealed_subterranean_outpost"
+    ],
+    [],
+    [
+      "secretfire:dead_earth_meteorite_ore",
+      "secretfire:dead_earth_fissure_vein",
+      "secretfire:pyrite_ore",
+      "secretfire:thermonite_ore",
+      "secretfire:sulfur_deposit",
+      "secretfire:deep_geothermal_pocket"
+    ],
+    [
+      "secretfire:geothermal_vent"
+    ],
+    [],
+    [],
+    []
+  ],
+  "has_precipitation": false,
+  "temperature": 0.9
+}

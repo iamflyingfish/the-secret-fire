@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " TT",
+    "IPT",
+    "SI "
+  ],
+  "key": {
+    "T": "secretfire:thermonite_crystal",
+    "I": "secretfire:iron_sulfide_plate",
+    "P": "secretfire:pyrite_ingot",
+    "S": "secretfire:star_iron_ingot"
+  },
+  "result": {
+    "count": 1,
+    "id": "secretfire:thermic_cutter"
+  }
+}

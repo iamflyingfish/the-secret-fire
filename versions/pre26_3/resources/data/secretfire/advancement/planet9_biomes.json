@@ -1,0 +1,103 @@
+{
+  "parent": "secretfire:induction_shaft",
+  "display": {
+    "icon": {
+      "id": "secretfire:frozen_methane"
+    },
+    "title": {
+      "translate": "advancements.secretfire.planet9_biomes.title"
+    },
+    "description": {
+      "translate": "advancements.secretfire.planet9_biomes.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "dead_earth_wastes": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "biomes": "secretfire:dead_earth_wastes"
+            }
+          }
+          }
+        ]
+      }
+    },
+    "frozen_methane_glaciers": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "biomes": "secretfire:frozen_methane_glaciers"
+            }
+          }
+          }
+        ]
+      }
+    },
+    "magnetic_canyons": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "biomes": "secretfire:magnetic_canyons"
+            }
+          }
+          }
+        ]
+      }
+    },
+    "sulfur_ash_basins": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "biomes": "secretfire:sulfur_ash_basins"
+            }
+          }
+          }
+        ]
+      }
+    },
+    "the_caldera": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "biomes": "secretfire:the_caldera"
+            }
+          }
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "experience": 120
+  }
+}

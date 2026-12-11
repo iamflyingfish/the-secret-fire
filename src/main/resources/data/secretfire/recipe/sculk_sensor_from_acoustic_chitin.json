@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    " C ",
+    "CPC",
+    " C "
+  ],
+  "key": {
+    "C": "secretfire:acoustic_chitin",
+    "P": "secretfire:pressure_crystal"
+  },
+  "result": {
+    "count": 1,
+    "id": "minecraft:sculk_sensor"
+  }
+}

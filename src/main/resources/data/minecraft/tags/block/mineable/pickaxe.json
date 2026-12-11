@@ -1,0 +1,26 @@
+{
+  "replace": false,
+  "values": [
+    "secretfire:ancient_altar",
+    "secretfire:ember_meteorite",
+    "secretfire:frozen_basalt_regolith",
+    "secretfire:geothermal_vein_stone",
+    "secretfire:frost_crust",
+    "secretfire:pyrite_ore",
+    "secretfire:thermonite_ore",
+    "secretfire:frozen_methane",
+    "secretfire:brittle_methane_ice",
+    "secretfire:cosmic_ice",
+    "secretfire:carbon_chondrite",
+    "secretfire:heavy_core_ore",
+    "secretfire:basalt_alloy_bricks",
+    "secretfire:chiseled_cryo_monolith",
+    "secretfire:cryo_crystal_lamp",
+    "secretfire:thermonite_beacon_lamp",
+    "secretfire:plated_iridium_panel",
+    "secretfire:cryo_icicle",
+    "secretfire:sulfur_deposit",
+    "secretfire:field_heater",
+    "secretfire:ember_lantern"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "secretfire:pyrite_ore",
+    "secretfire:thermonite_ore",
+    "secretfire:heavy_core_ore"
+  ]
+}

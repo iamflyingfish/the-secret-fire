@@ -1,0 +1,19 @@
+{
+  "feature": "secretfire:abandoned_mine_shaft_p9",
+  "placement": [
+    {
+      "type": "minecraft:rarity_filter",
+      "chance": 11
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:heightmap",
+      "heightmap": "MOTION_BLOCKING_NO_LEAVES"
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

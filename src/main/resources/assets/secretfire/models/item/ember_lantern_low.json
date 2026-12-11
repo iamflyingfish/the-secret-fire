@@ -1,0 +1,6 @@
+{
+  "parent": "secretfire:item/ember_lantern_high",
+  "textures": {
+    "core": "secretfire:block/ember_lantern_core_low"
+  }
+}

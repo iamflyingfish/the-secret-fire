@@ -1,0 +1,26 @@
+{
+  "parent": "secretfire:deep_caldera",
+  "display": {
+    "icon": {
+      "id": "secretfire:singularity_catalyst"
+    },
+    "title": {
+      "translate": "advancements.secretfire.awakened_hearth.title"
+    },
+    "description": {
+      "translate": "advancements.secretfire.awakened_hearth.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "unlocked": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 350
+  }
+}

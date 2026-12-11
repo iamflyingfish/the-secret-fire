@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "secretfire:frozen_basalt_regolith"
+        }
+      ],
+      "rolls": 1.0
+    }
+  ]
+}

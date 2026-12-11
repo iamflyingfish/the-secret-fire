@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " I ",
+    "IAI",
+    " B "
+  ],
+  "key": {
+    "I": "secretfire:star_iron_ingot",
+    "A": "minecraft:amethyst_shard",
+    "B": "minecraft:blaze_powder"
+  },
+  "result": {
+    "count": 1,
+    "id": "secretfire:ember_compass"
+  }
+}

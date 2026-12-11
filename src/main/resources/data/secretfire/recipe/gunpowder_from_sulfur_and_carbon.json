@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "secretfire:sulfur_chunk",
+    "secretfire:meteoric_carbon"
+  ],
+  "result": {
+    "count": 2,
+    "id": "minecraft:gunpowder"
+  }
+}

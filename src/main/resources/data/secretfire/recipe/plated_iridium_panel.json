@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "SI",
+    "CS"
+  ],
+  "key": {
+    "S": "secretfire:iron_sulfide_plate",
+    "I": "secretfire:iridium_fragment",
+    "C": "secretfire:meteoric_carbon"
+  },
+  "result": {
+    "id": "secretfire:plated_iridium_panel",
+    "count": 4
+  }
+}

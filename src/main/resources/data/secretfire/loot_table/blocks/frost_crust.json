@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "condition": "minecraft:tool/can_silk_touch",
+          "name": "secretfire:frost_crust"
+        }
+      ],
+      "rolls": 1.0
+    }
+  ]
+}

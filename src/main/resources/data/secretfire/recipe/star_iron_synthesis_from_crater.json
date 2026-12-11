@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ICI",
+    "MRM",
+    "ICI"
+  ],
+  "key": {
+    "I": "secretfire:iridium_fragment",
+    "C": "secretfire:meteoric_carbon",
+    "M": "secretfire:methane_shard",
+    "R": "secretfire:raw_star_iron"
+  },
+  "result": {
+    "id": "secretfire:star_iron_ingot",
+    "count": 2
+  }
+}

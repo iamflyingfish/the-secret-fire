@@ -1,0 +1,26 @@
+{
+  "parent": "secretfire:root",
+  "display": {
+    "icon": {
+      "id": "secretfire:ember_meteorite"
+    },
+    "title": {
+      "translate": "advancements.secretfire.meteor_crater.title"
+    },
+    "description": {
+      "translate": "advancements.secretfire.meteor_crater.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "unlocked": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 35
+  }
+}

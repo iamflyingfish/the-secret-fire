@@ -1,0 +1,182 @@
+{
+  "parent": "minecraft:block/block",
+  "credit": "Secret Fire ancient altar, carved Planet 9 pedestal",
+  "texture_size": [16, 16],
+  "textures": {
+    "particle": "secretfire:block/ancient_altar_side",
+    "side": "secretfire:block/ancient_altar_side",
+    "bottom": "secretfire:block/ancient_altar_bottom",
+    "top": "secretfire:block/ancient_altar_top"
+  },
+  "elements": [
+    {
+      "name": "plinth_lower",
+      "from": [0, 0, 0],
+      "to": [16, 3, 16],
+      "faces": {
+        "down": { "texture": "#bottom", "uv": [0, 0, 16, 16], "cullface": "down" },
+        "up": { "texture": "#bottom", "uv": [0, 0, 16, 16] },
+        "north": { "texture": "#side", "uv": [0, 0, 16, 3], "cullface": "north" },
+        "south": { "texture": "#side", "uv": [0, 0, 16, 3], "cullface": "south" },
+        "west": { "texture": "#side", "uv": [0, 0, 16, 3], "cullface": "west" },
+        "east": { "texture": "#side", "uv": [0, 0, 16, 3], "cullface": "east" }
+      }
+    },
+    {
+      "name": "plinth_upper",
+      "from": [1, 3, 1],
+      "to": [15, 5, 15],
+      "faces": {
+        "down": { "texture": "#bottom", "uv": [1, 1, 15, 15] },
+        "up": { "texture": "#side", "uv": [1, 1, 15, 15] },
+        "north": { "texture": "#side", "uv": [1, 3, 15, 5] },
+        "south": { "texture": "#side", "uv": [1, 3, 15, 5] },
+        "west": { "texture": "#side", "uv": [1, 3, 15, 5] },
+        "east": { "texture": "#side", "uv": [1, 3, 15, 5] }
+      }
+    },
+    {
+      "name": "monolith_core",
+      "from": [2, 5, 2],
+      "to": [14, 12, 14],
+      "faces": {
+        "down": { "texture": "#bottom", "uv": [2, 2, 14, 14] },
+        "up": { "texture": "#side", "uv": [2, 2, 14, 14] },
+        "north": { "texture": "#side", "uv": [2, 5, 14, 12] },
+        "south": { "texture": "#side", "uv": [2, 5, 14, 12] },
+        "west": { "texture": "#side", "uv": [2, 5, 14, 12] },
+        "east": { "texture": "#side", "uv": [2, 5, 14, 12] }
+      }
+    },
+    {
+      "name": "buttress_nw",
+      "from": [1, 4, 1],
+      "to": [3, 13, 3],
+      "faces": {
+        "down": { "texture": "#bottom", "uv": [0, 0, 2, 2] },
+        "up": { "texture": "#side", "uv": [0, 0, 2, 2] },
+        "north": { "texture": "#side", "uv": [1, 4, 3, 13] },
+        "south": { "texture": "#side", "uv": [1, 4, 3, 13] },
+        "west": { "texture": "#side", "uv": [1, 4, 3, 13] },
+        "east": { "texture": "#side", "uv": [1, 4, 3, 13] }
+      }
+    },
+    {
+      "name": "buttress_ne",
+      "from": [13, 4, 1],
+      "to": [15, 13, 3],
+      "faces": {
+        "down": { "texture": "#bottom", "uv": [14, 0, 16, 2] },
+        "up": { "texture": "#side", "uv": [14, 0, 16, 2] },
+        "north": { "texture": "#side", "uv": [13, 4, 15, 13] },
+        "south": { "texture": "#side", "uv": [13, 4, 15, 13] },
+        "west": { "texture": "#side", "uv": [13, 4, 15, 13] },
+        "east": { "texture": "#side", "uv": [13, 4, 15, 13] }
+      }
+    },
+    {
+      "name": "buttress_sw",
+      "from": [1, 4, 13],
+      "to": [3, 13, 15],
+      "faces": {
+        "down": { "texture": "#bottom", "uv": [0, 14, 2, 16] },
+        "up": { "texture": "#side", "uv": [0, 14, 2, 16] },
+        "north": { "texture": "#side", "uv": [1, 4, 3, 13] },
+        "south": { "texture": "#side", "uv": [1, 4, 3, 13] },
+        "west": { "texture": "#side", "uv": [1, 4, 3, 13] },
+        "east": { "texture": "#side", "uv": [1, 4, 3, 13] }
+      }
+    },
+    {
+      "name": "buttress_se",
+      "from": [13, 4, 13],
+      "to": [15, 13, 15],
+      "faces": {
+        "down": { "texture": "#bottom", "uv": [14, 14, 16, 16] },
+        "up": { "texture": "#side", "uv": [14, 14, 16, 16] },
+        "north": { "texture": "#side", "uv": [13, 4, 15, 13] },
+        "south": { "texture": "#side", "uv": [13, 4, 15, 13] },
+        "west": { "texture": "#side", "uv": [13, 4, 15, 13] },
+        "east": { "texture": "#side", "uv": [13, 4, 15, 13] }
+      }
+    },
+    {
+      "name": "altar_table",
+      "from": [0, 12, 0],
+      "to": [16, 14, 16],
+      "faces": {
+        "down": { "texture": "#bottom", "uv": [0, 0, 16, 16] },
+        "up": { "texture": "#side", "uv": [0, 0, 16, 16] },
+        "north": { "texture": "#side", "uv": [0, 12, 16, 14] },
+        "south": { "texture": "#side", "uv": [0, 12, 16, 14] },
+        "west": { "texture": "#side", "uv": [0, 12, 16, 14] },
+        "east": { "texture": "#side", "uv": [0, 12, 16, 14] }
+      }
+    },
+    {
+      "name": "rim_north",
+      "from": [0, 14, 0],
+      "to": [16, 16, 3],
+      "faces": {
+        "down": { "texture": "#bottom", "uv": [0, 0, 16, 3] },
+        "up": { "texture": "#top", "uv": [0, 0, 16, 3] },
+        "north": { "texture": "#side", "uv": [0, 14, 16, 16] },
+        "south": { "texture": "#side", "uv": [0, 14, 16, 16] },
+        "west": { "texture": "#side", "uv": [0, 14, 16, 16] },
+        "east": { "texture": "#side", "uv": [0, 14, 16, 16] }
+      }
+    },
+    {
+      "name": "rim_south",
+      "from": [0, 14, 13],
+      "to": [16, 16, 16],
+      "faces": {
+        "down": { "texture": "#bottom", "uv": [0, 13, 16, 16] },
+        "up": { "texture": "#top", "uv": [0, 13, 16, 16] },
+        "north": { "texture": "#side", "uv": [0, 14, 16, 16] },
+        "south": { "texture": "#side", "uv": [0, 14, 16, 16] },
+        "west": { "texture": "#side", "uv": [0, 14, 16, 16] },
+        "east": { "texture": "#side", "uv": [0, 14, 16, 16] }
+      }
+    },
+    {
+      "name": "rim_west",
+      "from": [0, 14, 3],
+      "to": [3, 16, 13],
+      "faces": {
+        "down": { "texture": "#bottom", "uv": [0, 3, 3, 13] },
+        "up": { "texture": "#top", "uv": [0, 3, 3, 13] },
+        "north": { "texture": "#side", "uv": [0, 14, 3, 16] },
+        "south": { "texture": "#side", "uv": [0, 14, 3, 16] },
+        "west": { "texture": "#side", "uv": [0, 14, 3, 16] },
+        "east": { "texture": "#side", "uv": [0, 14, 3, 16] }
+      }
+    },
+    {
+      "name": "rim_east",
+      "from": [13, 14, 3],
+      "to": [16, 16, 13],
+      "faces": {
+        "down": { "texture": "#bottom", "uv": [13, 3, 16, 13] },
+        "up": { "texture": "#top", "uv": [13, 3, 16, 13] },
+        "north": { "texture": "#side", "uv": [13, 14, 16, 16] },
+        "south": { "texture": "#side", "uv": [13, 14, 16, 16] },
+        "west": { "texture": "#side", "uv": [13, 14, 16, 16] },
+        "east": { "texture": "#side", "uv": [13, 14, 16, 16] }
+      }
+    },
+    {
+      "name": "basin_floor",
+      "from": [3, 13.5, 3],
+      "to": [13, 14.5, 13],
+      "faces": {
+        "down": { "texture": "#bottom", "uv": [3, 3, 13, 13] },
+        "up": { "texture": "#top", "uv": [3, 3, 13, 13] },
+        "north": { "texture": "#top", "uv": [3, 3, 13, 13] },
+        "south": { "texture": "#top", "uv": [3, 3, 13, 13] },
+        "west": { "texture": "#top", "uv": [3, 3, 13, 13] },
+        "east": { "texture": "#top", "uv": [3, 3, 13, 13] }
+      }
+    }
+  ]
+}

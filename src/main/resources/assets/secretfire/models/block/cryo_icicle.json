@@ -1,0 +1,42 @@
+{
+  "textures": {
+    "particle": "secretfire:block/cosmic_ice",
+    "ice": "secretfire:block/cosmic_ice"
+  },
+  "elements": [
+    {
+      "from": [4, 10, 4],
+      "to": [12, 16, 12],
+      "faces": {
+        "up": { "uv": [4, 4, 12, 12], "texture": "#ice" },
+        "down": { "uv": [4, 4, 12, 12], "texture": "#ice" },
+        "north": { "uv": [4, 0, 12, 6], "texture": "#ice" },
+        "south": { "uv": [4, 0, 12, 6], "texture": "#ice" },
+        "west": { "uv": [4, 0, 12, 6], "texture": "#ice" },
+        "east": { "uv": [4, 0, 12, 6], "texture": "#ice" }
+      }
+    },
+    {
+      "from": [5.5, 4, 5.5],
+      "to": [10.5, 10, 10.5],
+      "faces": {
+        "down": { "uv": [5, 5, 11, 11], "texture": "#ice" },
+        "north": { "uv": [5, 6, 11, 12], "texture": "#ice" },
+        "south": { "uv": [5, 6, 11, 12], "texture": "#ice" },
+        "west": { "uv": [5, 6, 11, 12], "texture": "#ice" },
+        "east": { "uv": [5, 6, 11, 12], "texture": "#ice" }
+      }
+    },
+    {
+      "from": [6.8, 1, 6.8],
+      "to": [9.2, 4, 9.2],
+      "faces": {
+        "down": { "uv": [7, 7, 9, 9], "texture": "#ice" },
+        "north": { "uv": [7, 12, 9, 15], "texture": "#ice" },
+        "south": { "uv": [7, 12, 9, 15], "texture": "#ice" },
+        "west": { "uv": [7, 12, 9, 15], "texture": "#ice" },
+        "east": { "uv": [7, 12, 9, 15], "texture": "#ice" }
+      }
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "IPI",
+    "MBM",
+    "C C"
+  ],
+  "key": {
+    "I": "secretfire:iridium_fragment",
+    "P": "secretfire:pyrite_ingot",
+    "M": "secretfire:methane_shard",
+    "B": "secretfire:thermal_boots",
+    "C": "secretfire:cosmic_ice_shard"
+  },
+  "result": {
+    "id": "secretfire:kinetic_boots",
+    "count": 1
+  }
+}

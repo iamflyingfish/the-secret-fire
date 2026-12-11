@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:ore",
+  "discard_chance_on_air_exposure": 0.0,
+  "size": 10,
+  "targets": [
+    {
+      "state": "secretfire:frozen_methane",
+      "target": {
+        "predicate_type": "minecraft:any_of",
+        "rules": [
+          { "predicate_type": "minecraft:block_match", "block": "minecraft:blackstone" },
+          { "predicate_type": "minecraft:block_match", "block": "minecraft:basalt" },
+          { "predicate_type": "minecraft:block_match", "block": "minecraft:smooth_basalt" },
+          { "predicate_type": "minecraft:block_match", "block": "minecraft:deepslate" },
+          { "predicate_type": "minecraft:block_match", "block": "minecraft:packed_ice" },
+          { "predicate_type": "minecraft:block_match", "block": "secretfire:frozen_basalt_regolith" }
+        ]
+      }
+    }
+  ]
+}

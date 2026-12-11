@@ -1,0 +1,26 @@
+{
+  "parent": "secretfire:first_watchman",
+  "display": {
+    "icon": {
+      "id": "secretfire:ember_lantern"
+    },
+    "title": {
+      "translate": "advancements.secretfire.watchman_monument.title"
+    },
+    "description": {
+      "translate": "advancements.secretfire.watchman_monument.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "unlocked": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 200
+  }
+}

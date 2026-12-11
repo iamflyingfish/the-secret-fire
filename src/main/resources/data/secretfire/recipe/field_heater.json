@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "PTP",
+    "PBP",
+    "BBB"
+  ],
+  "key": {
+    "P": "secretfire:pyrite_ingot",
+    "T": "secretfire:thermonite_crystal",
+    "B": "minecraft:basalt"
+  },
+  "result": {
+    "count": 1,
+    "id": "secretfire:field_heater"
+  }
+}

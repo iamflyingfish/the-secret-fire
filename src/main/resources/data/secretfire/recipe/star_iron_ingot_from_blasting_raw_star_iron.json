@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:blasting",
+  "cookingtime": 100,
+  "experience": 1.0,
+  "group": "star_iron_ingot",
+  "ingredient": "secretfire:raw_star_iron",
+  "result": {
+    "id": "secretfire:star_iron_ingot"
+  }
+}

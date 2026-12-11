@@ -1,0 +1,7 @@
+{
+  "type": "secretfire:ancient_fire_altar",
+  "biomes": "#secretfire:has_structure/extinguished_hearths",
+  "step": "surface_structures",
+  "spawn_overrides": {},
+  "terrain_adaptation": "beard_thin"
+}

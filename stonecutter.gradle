@@ -1,0 +1,123 @@
+plugins {
+	id 'dev.kikugie.stonecutter'
+	id 'net.fabricmc.fabric-loom' version "${loom_version}" apply false
+}
+
+stonecutter.active '26.3' /* [SC] DO NOT EDIT */
+
+abstract class BuildRustCoreTask extends org.gradle.api.DefaultTask {
+	@javax.inject.Inject
+	abstract org.gradle.process.ExecOperations getExecOperations()
+
+	@javax.inject.Inject
+	abstract org.gradle.api.file.FileSystemOperations getFileSystemOperations()
+
+	@org.gradle.api.tasks.Internal
+	abstract org.gradle.api.file.DirectoryProperty getWorkspaceDir()
+
+	private static String detectOsArchDir() {
+		def osName = System.getProperty("os.name").toLowerCase(Locale.ROOT)
+		def osArch = System.getProperty("os.arch").toLowerCase(Locale.ROOT)
+		def osPart = osName.contains("win") ? "windows" : (osName.contains("mac") ? "macos" : "linux")
+		def archPart = (osArch == "aarch64" || osArch == "arm64") ? "aarch64" : "x86_64"
+		return "${osPart}-${archPart}"
+	}
+
+	private static String nativeLibFileName() {
+		def osName = System.getProperty("os.name").toLowerCase(Locale.ROOT)
+		if (osName.contains("win")) return "secret_fire_core.dll"
+		if (osName.contains("mac")) return "libsecret_fire_core.dylib"
+		return "libsecret_fire_core.so"
+	}
+
+	@org.gradle.api.tasks.TaskAction
+	void buildCore() {
+		def osArchDir = detectOsArchDir()
+		def libName = nativeLibFileName()
+		def rootDirFile = workspaceDir.get().asFile
+		def rustCoreDir = new File(rootDirFile, 'rust-core')
+		def destDir = new File(rootDirFile, "src/main/resources/natives/${osArchDir}")
+		def destLib = new File(destDir, libName)
+
+		def isWindows = System.getProperty("os.name").toLowerCase(Locale.ROOT).contains("win")
+		def cargoName = isWindows ? "cargo.exe" : "cargo"
+		def cargoExecutable = null
+		def pathEnv = System.getenv("PATH") ?: ""
+		for (String entry : pathEnv.split(File.pathSeparator)) {
+			if (!entry) continue
+			def candidate = new File(entry, cargoName)
+			if (candidate.isFile()) {
+				cargoExecutable = candidate.absolutePath
+				break
+			}
+		}
+
+		if (cargoExecutable == null) {
+			if (destLib.isFile()) {
+				logger.lifecycle("Cargo not found; reusing prebuilt native library at ${destLib}")
+				return
+			}
+			throw new org.gradle.api.GradleException("Cargo is not installed and no prebuilt native library was found at ${destLib}")
+		}
+
+		def userHome = System.getProperty("user.home")
+		def cargoHome = System.getenv("CARGO_HOME") ?: new File(userHome, ".cargo").absolutePath
+		def workspaceRoot = rootDirFile.absolutePath
+		def encodedFlags = [
+			"--remap-path-prefix=${userHome}=/home",
+			"--remap-path-prefix=${cargoHome}=/cargo",
+			"--remap-path-prefix=${workspaceRoot}=/src"
+		]
+		def existingEncoded = System.getenv("CARGO_ENCODED_RUSTFLAGS")
+		if (existingEncoded) {
+			encodedFlags.add(0, existingEncoded)
+		}
+
+		execOperations.exec { spec ->
+			spec.workingDir = rustCoreDir
+			spec.environment('CARGO_ENCODED_RUSTFLAGS', encodedFlags.join("\u001f"))
+			spec.commandLine(cargoExecutable, 'build', '--release')
+		}
+
+		def srcLib = new File(rustCoreDir, "target/release/${libName}")
+		destDir.mkdirs()
+		fileSystemOperations.copy { copySpec ->
+			copySpec.from(srcLib)
+			copySpec.into(destDir)
+		}
+		logger.lifecycle("Copied native library ${srcLib} -> ${destLib}")
+	}
+}
+
+tasks.register('buildRustCore', BuildRustCoreTask) {
+	group = 'build'
+	description = 'Compiles the Rust secret_fire_core cdylib when cargo is available, or reuses prebuilt binaries.'
+	workspaceDir.set(layout.projectDirectory)
+}
+
+tasks.register('buildAllJars') {
+	group = 'build'
+	description = 'Builds all Minecraft target versions (26.1, 26.2, 26.3) and collects final JARs into build/libs/.'
+	dependsOn stonecutter.tasks.named('build')
+	doLast {
+		def outDir = file('build/libs')
+		outDir.mkdirs()
+		subprojects.each { sub ->
+			def subLibs = new File(sub.buildDir, 'libs')
+			if (subLibs.isDirectory()) {
+				copy {
+					from subLibs
+					into outDir
+					include '*.jar'
+				}
+			}
+		}
+		logger.lifecycle("Collected all version JARs into ${outDir}")
+	}
+}
+
+tasks.register('verifyAllVersions') {
+	group = 'verification'
+	description = 'Runs check & OptimizationVerificationTest across all Minecraft versions.'
+	dependsOn stonecutter.tasks.named('check')
+}

@@ -1,0 +1,941 @@
+{
+  "cosmic_hum": {
+    "subtitle": "subtitles.secretfire.cosmic_hum",
+    "sounds": [
+      {
+        "name": "secretfire:cosmic_hum",
+        "volume": 0.50,
+        "stream": true
+      }
+    ]
+  },
+  "ember_whisper": {
+    "subtitle": "subtitles.secretfire.ember_whisper",
+    "sounds": [
+      {
+        "name": "secretfire:ember_whisper",
+        "volume": 0.48,
+        "pitch": 1.0,
+        "weight": 3,
+        "attenuation_distance": 16
+      },
+      {
+        "name": "secretfire:ember_whisper_2",
+        "volume": 0.46,
+        "pitch": 0.98,
+        "weight": 2,
+        "attenuation_distance": 16
+      },
+      {
+        "name": "secretfire:ember_whisper_3",
+        "volume": 0.47,
+        "pitch": 1.02,
+        "weight": 2,
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "meteor_impact": {
+    "subtitle": "subtitles.secretfire.meteor_impact",
+    "sounds": [
+      {
+        "name": "secretfire:meteor_impact",
+        "volume": 0.86,
+        "pitch": 1.0,
+        "attenuation_distance": 88
+      }
+    ]
+  },
+  "sanctuary_pulse": {
+    "subtitle": "subtitles.secretfire.sanctuary_pulse",
+    "sounds": [
+      {
+        "name": "secretfire:sanctuary_pulse",
+        "volume": 0.56,
+        "pitch": 1.0,
+        "weight": 3,
+        "attenuation_distance": 24
+      },
+      {
+        "name": "secretfire:sanctuary_pulse",
+        "volume": 0.54,
+        "pitch": 0.96,
+        "weight": 2,
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "boss_step": {
+    "subtitle": "subtitles.secretfire.boss_step",
+    "sounds": [
+      {
+        "name": "secretfire:boss_step_1",
+        "volume": 0.70,
+        "pitch": 0.98,
+        "weight": 3,
+        "attenuation_distance": 32
+      },
+      {
+        "name": "secretfire:boss_step_2",
+        "volume": 0.68,
+        "pitch": 1.02,
+        "weight": 2,
+        "attenuation_distance": 32
+      },
+      {
+        "name": "secretfire:boss_step_3",
+        "volume": 0.72,
+        "pitch": 0.95,
+        "weight": 2,
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "boss_cleave": {
+    "subtitle": "subtitles.secretfire.boss_cleave",
+    "sounds": [
+      {
+        "name": "secretfire:boss_cleave",
+        "volume": 0.74,
+        "pitch": 1.0,
+        "weight": 3,
+        "attenuation_distance": 34
+      },
+      {
+        "name": "secretfire:boss_cleave",
+        "volume": 0.72,
+        "pitch": 0.95,
+        "weight": 2,
+        "attenuation_distance": 34
+      },
+      {
+        "name": "secretfire:boss_cleave",
+        "volume": 0.74,
+        "pitch": 1.05,
+        "weight": 2,
+        "attenuation_distance": 34
+      }
+    ]
+  },
+  "boss_shield_break": {
+    "subtitle": "subtitles.secretfire.boss_shield_break",
+    "sounds": [
+      {
+        "name": "secretfire:boss_shield_break",
+        "volume": 0.74,
+        "pitch": 1.0,
+        "weight": 3,
+        "attenuation_distance": 36
+      },
+      {
+        "name": "secretfire:boss_shield_break",
+        "volume": 0.72,
+        "pitch": 0.94,
+        "weight": 2,
+        "attenuation_distance": 36
+      }
+    ]
+  },
+  "boss_whip": {
+    "subtitle": "subtitles.secretfire.boss_whip",
+    "sounds": [
+      {
+        "name": "secretfire:boss_whip",
+        "volume": 0.74,
+        "pitch": 1.0,
+        "weight": 3,
+        "attenuation_distance": 38
+      },
+      {
+        "name": "secretfire:boss_whip",
+        "volume": 0.72,
+        "pitch": 0.95,
+        "weight": 2,
+        "attenuation_distance": 38
+      },
+      {
+        "name": "secretfire:boss_whip",
+        "volume": 0.74,
+        "pitch": 1.06,
+        "weight": 2,
+        "attenuation_distance": 38
+      }
+    ]
+  },
+  "boss_slam": {
+    "subtitle": "subtitles.secretfire.boss_slam",
+    "sounds": [
+      {
+        "name": "secretfire:boss_slam",
+        "volume": 0.78,
+        "pitch": 1.0,
+        "weight": 3,
+        "attenuation_distance": 44
+      },
+      {
+        "name": "secretfire:boss_slam",
+        "volume": 0.76,
+        "pitch": 0.94,
+        "weight": 2,
+        "attenuation_distance": 44
+      }
+    ]
+  },
+  "boss_hurt": {
+    "subtitle": "subtitles.secretfire.boss_hurt",
+    "sounds": [
+      {
+        "name": "secretfire:boss_hurt",
+        "volume": 0.70,
+        "pitch": 1.0,
+        "weight": 3,
+        "attenuation_distance": 32
+      },
+      {
+        "name": "secretfire:boss_hurt",
+        "volume": 0.68,
+        "pitch": 0.94,
+        "weight": 2,
+        "attenuation_distance": 32
+      },
+      {
+        "name": "secretfire:boss_hurt",
+        "volume": 0.68,
+        "pitch": 1.05,
+        "weight": 2,
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "boss_death": {
+    "subtitle": "subtitles.secretfire.boss_death",
+    "sounds": [
+      {
+        "name": "secretfire:boss_death",
+        "volume": 0.80,
+        "pitch": 0.98,
+        "attenuation_distance": 56
+      }
+    ]
+  },
+  "firestorm_vortex": {
+    "subtitle": "subtitles.secretfire.firestorm_vortex",
+    "sounds": [
+      {
+        "name": "secretfire:firestorm_vortex",
+        "volume": 0.74,
+        "pitch": 1.0,
+        "weight": 3,
+        "attenuation_distance": 48
+      },
+      {
+        "name": "secretfire:firestorm_vortex",
+        "volume": 0.72,
+        "pitch": 0.95,
+        "weight": 2,
+        "attenuation_distance": 48
+      },
+      {
+        "name": "secretfire:firestorm_vortex",
+        "volume": 0.72,
+        "pitch": 1.04,
+        "weight": 2,
+        "attenuation_distance": 48
+      }
+    ]
+  },
+  "dead_earth_wind": {
+    "subtitle": "subtitles.secretfire.dead_earth_wind",
+    "sounds": [
+      {
+        "name": "secretfire:dead_earth_wind",
+        "volume": 0.40,
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "dead_earth_ice_crack": {
+    "subtitle": "subtitles.secretfire.dead_earth_ice_crack",
+    "sounds": [
+      {
+        "name": "secretfire:dead_earth_ice_crack",
+        "volume": 0.56,
+        "pitch": 1.0,
+        "weight": 3,
+        "attenuation_distance": 28
+      },
+      {
+        "name": "secretfire:dead_earth_ice_crack",
+        "volume": 0.52,
+        "pitch": 0.92,
+        "weight": 2,
+        "attenuation_distance": 28
+      },
+      {
+        "name": "secretfire:dead_earth_ice_crack",
+        "volume": 0.54,
+        "pitch": 1.06,
+        "weight": 2,
+        "attenuation_distance": 28
+      }
+    ]
+  },
+  "dead_earth_seismic": {
+    "subtitle": "subtitles.secretfire.dead_earth_seismic",
+    "sounds": [
+      {
+        "name": "secretfire:dead_earth_seismic",
+        "volume": 0.64,
+        "pitch": 1.0,
+        "weight": 3,
+        "attenuation_distance": 48
+      },
+      {
+        "name": "secretfire:dead_earth_seismic",
+        "volume": 0.60,
+        "pitch": 0.93,
+        "weight": 2,
+        "attenuation_distance": 48
+      }
+    ]
+  },
+  "crustacean_step": {
+    "subtitle": "subtitles.secretfire.crustacean_step",
+    "sounds": [
+      {
+        "name": "secretfire:entity/crustacean_step_1",
+        "volume": 0.54,
+        "pitch": 1.0,
+        "weight": 3,
+        "attenuation_distance": 18
+      },
+      {
+        "name": "secretfire:entity/crustacean_step_2",
+        "volume": 0.51,
+        "pitch": 0.96,
+        "weight": 2,
+        "attenuation_distance": 18
+      },
+      {
+        "name": "secretfire:entity/crustacean_step_3",
+        "volume": 0.55,
+        "pitch": 1.03,
+        "weight": 2,
+        "attenuation_distance": 18
+      }
+    ]
+  },
+  "crustacean_creak": {
+    "subtitle": "subtitles.secretfire.crustacean_creak",
+    "sounds": [
+      {
+        "name": "secretfire:entity/crustacean_creak_1",
+        "volume": 0.66,
+        "pitch": 1.0,
+        "weight": 3,
+        "attenuation_distance": 26
+      },
+      {
+        "name": "secretfire:entity/crustacean_creak_2",
+        "volume": 0.63,
+        "pitch": 0.96,
+        "weight": 2,
+        "attenuation_distance": 26
+      },
+      {
+        "name": "secretfire:entity/crustacean_creak_3",
+        "volume": 0.64,
+        "pitch": 1.04,
+        "weight": 2,
+        "attenuation_distance": 26
+      }
+    ]
+  },
+  "crustacean_steam": {
+    "subtitle": "subtitles.secretfire.crustacean_steam",
+    "sounds": [
+      {
+        "name": "secretfire:entity/crustacean_steam_1",
+        "volume": 0.66,
+        "pitch": 1.0,
+        "weight": 3,
+        "attenuation_distance": 26
+      },
+      {
+        "name": "secretfire:entity/crustacean_steam_2",
+        "volume": 0.63,
+        "pitch": 0.97,
+        "weight": 2,
+        "attenuation_distance": 26
+      },
+      {
+        "name": "secretfire:entity/crustacean_steam_3",
+        "volume": 0.64,
+        "pitch": 1.04,
+        "weight": 2,
+        "attenuation_distance": 26
+      }
+    ]
+  },
+  "crustacean_warn": {
+    "subtitle": "subtitles.secretfire.crustacean_warn",
+    "sounds": [
+      {
+        "name": "secretfire:entity/crustacean_warn_1",
+        "volume": 0.64,
+        "pitch": 1.0,
+        "weight": 3,
+        "attenuation_distance": 22
+      },
+      {
+        "name": "secretfire:entity/crustacean_warn_2",
+        "volume": 0.62,
+        "pitch": 0.96,
+        "weight": 2,
+        "attenuation_distance": 22
+      }
+    ]
+  },
+  "stalker_click": {
+    "subtitle": "subtitles.secretfire.stalker_click",
+    "sounds": [
+      {
+        "name": "secretfire:entity/stalker_click_1",
+        "volume": 0.66,
+        "pitch": 1.0,
+        "weight": 3,
+        "attenuation_distance": 28
+      },
+      {
+        "name": "secretfire:entity/stalker_click_2",
+        "volume": 0.62,
+        "pitch": 0.97,
+        "weight": 2,
+        "attenuation_distance": 28
+      },
+      {
+        "name": "secretfire:entity/stalker_click_3",
+        "volume": 0.64,
+        "pitch": 1.04,
+        "weight": 2,
+        "attenuation_distance": 28
+      }
+    ]
+  },
+  "stalker_growl": {
+    "subtitle": "subtitles.secretfire.stalker_growl",
+    "sounds": [
+      {
+        "name": "secretfire:entity/stalker_growl_1",
+        "volume": 0.66,
+        "pitch": 1.0,
+        "weight": 3,
+        "attenuation_distance": 26
+      },
+      {
+        "name": "secretfire:entity/stalker_growl_2",
+        "volume": 0.63,
+        "pitch": 0.96,
+        "weight": 2,
+        "attenuation_distance": 26
+      },
+      {
+        "name": "secretfire:entity/stalker_growl_3",
+        "volume": 0.64,
+        "pitch": 1.03,
+        "weight": 2,
+        "attenuation_distance": 26
+      }
+    ]
+  },
+  "stalker_pounce": {
+    "subtitle": "subtitles.secretfire.stalker_pounce",
+    "sounds": [
+      {
+        "name": "secretfire:entity/stalker_pounce_1",
+        "volume": 0.74,
+        "pitch": 1.0,
+        "weight": 3,
+        "attenuation_distance": 26
+      },
+      {
+        "name": "secretfire:entity/stalker_pounce_2",
+        "volume": 0.72,
+        "pitch": 0.96,
+        "weight": 2,
+        "attenuation_distance": 26
+      }
+    ]
+  },
+  "stalker_step": {
+    "subtitle": "subtitles.secretfire.stalker_step",
+    "sounds": [
+      {
+        "name": "secretfire:entity/stalker_step_1",
+        "volume": 0.45,
+        "pitch": 1.0,
+        "weight": 3,
+        "attenuation_distance": 18
+      },
+      {
+        "name": "secretfire:entity/stalker_step_2",
+        "volume": 0.42,
+        "pitch": 0.96,
+        "weight": 2,
+        "attenuation_distance": 18
+      },
+      {
+        "name": "secretfire:entity/stalker_step_3",
+        "volume": 0.44,
+        "pitch": 1.04,
+        "weight": 2,
+        "attenuation_distance": 18
+      }
+    ]
+  },
+  "tick_chitter": {
+    "subtitle": "subtitles.secretfire.tick_chitter",
+    "sounds": [
+      {
+        "name": "secretfire:entity/tick_chitter_1",
+        "volume": 0.46,
+        "pitch": 1.0,
+        "weight": 3,
+        "attenuation_distance": 16
+      },
+      {
+        "name": "secretfire:entity/tick_chitter_2",
+        "volume": 0.43,
+        "pitch": 0.96,
+        "weight": 2,
+        "attenuation_distance": 16
+      },
+      {
+        "name": "secretfire:entity/tick_chitter_3",
+        "volume": 0.45,
+        "pitch": 1.04,
+        "weight": 2,
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "tick_wake": {
+    "subtitle": "subtitles.secretfire.tick_wake",
+    "sounds": [
+      {
+        "name": "secretfire:entity/tick_wake_1",
+        "volume": 0.60,
+        "pitch": 1.0,
+        "weight": 3,
+        "attenuation_distance": 18
+      },
+      {
+        "name": "secretfire:entity/tick_wake_2",
+        "volume": 0.58,
+        "pitch": 0.96,
+        "weight": 2,
+        "attenuation_distance": 18
+      }
+    ]
+  },
+  "tick_latch": {
+    "subtitle": "subtitles.secretfire.tick_latch",
+    "sounds": [
+      {
+        "name": "secretfire:entity/tick_latch_1",
+        "volume": 0.64,
+        "pitch": 1.0,
+        "weight": 3,
+        "attenuation_distance": 18
+      },
+      {
+        "name": "secretfire:entity/tick_latch_2",
+        "volume": 0.62,
+        "pitch": 0.96,
+        "weight": 2,
+        "attenuation_distance": 18
+      }
+    ]
+  },
+  "frost_breath": {
+    "subtitle": "subtitles.secretfire.frost_breath",
+    "sounds": [
+      {
+        "name": "secretfire:misc/frost_breath_1",
+        "volume": 0.35,
+        "pitch": 1.0,
+        "weight": 2,
+        "attenuation_distance": 12
+      },
+      {
+        "name": "secretfire:misc/frost_breath_2",
+        "volume": 0.34,
+        "pitch": 0.97,
+        "weight": 2,
+        "attenuation_distance": 12
+      }
+    ]
+  },
+  "thermic_slice": {
+    "subtitle": "subtitles.secretfire.thermic_slice",
+    "sounds": [
+      {
+        "name": "secretfire:misc/thermic_slice",
+        "volume": 0.68,
+        "pitch": 1.0,
+        "weight": 3,
+        "attenuation_distance": 20
+      },
+      {
+        "name": "secretfire:misc/thermic_slice",
+        "volume": 0.66,
+        "pitch": 0.95,
+        "weight": 2,
+        "attenuation_distance": 20
+      },
+      {
+        "name": "secretfire:misc/thermic_slice",
+        "volume": 0.66,
+        "pitch": 1.05,
+        "weight": 2,
+        "attenuation_distance": 20
+      }
+    ]
+  },
+  "tectonic_slam": {
+    "subtitle": "subtitles.secretfire.tectonic_slam",
+    "sounds": [
+      {
+        "name": "secretfire:misc/tectonic_slam",
+        "volume": 0.76,
+        "pitch": 1.0,
+        "weight": 3,
+        "attenuation_distance": 44
+      },
+      {
+        "name": "secretfire:misc/tectonic_slam",
+        "volume": 0.74,
+        "pitch": 0.93,
+        "weight": 2,
+        "attenuation_distance": 44
+      }
+    ]
+  },
+  "rift_pulse": {
+    "subtitle": "subtitles.secretfire.rift_pulse",
+    "sounds": [
+      {
+        "name": "secretfire:misc/rift_pulse",
+        "volume": 0.64,
+        "pitch": 1.0,
+        "weight": 2,
+        "attenuation_distance": 20
+      },
+      {
+        "name": "secretfire:misc/rift_pulse",
+        "volume": 0.62,
+        "pitch": 0.95,
+        "weight": 2,
+        "attenuation_distance": 20
+      }
+    ]
+  },
+  "kinetic_thrust": {
+    "subtitle": "subtitles.secretfire.kinetic_thrust",
+    "sounds": [
+      {
+        "name": "secretfire:misc/kinetic_thrust",
+        "volume": 0.70,
+        "pitch": 1.0,
+        "weight": 3,
+        "attenuation_distance": 20
+      },
+      {
+        "name": "secretfire:misc/kinetic_thrust",
+        "volume": 0.68,
+        "pitch": 0.95,
+        "weight": 2,
+        "attenuation_distance": 20
+      }
+    ]
+  },
+  "induction_hum": {
+    "subtitle": "subtitles.secretfire.induction_hum",
+    "sounds": [
+      {
+        "name": "secretfire:misc/induction_hum",
+        "volume": 0.42,
+        "attenuation_distance": 26
+      }
+    ]
+  },
+  "hatch_seal": {
+    "subtitle": "subtitles.secretfire.hatch_seal",
+    "sounds": [
+      {
+        "name": "secretfire:misc/hatch_seal",
+        "volume": 0.70,
+        "pitch": 1.0,
+        "weight": 3,
+        "attenuation_distance": 28
+      },
+      {
+        "name": "secretfire:misc/hatch_seal",
+        "volume": 0.68,
+        "pitch": 0.94,
+        "weight": 2,
+        "attenuation_distance": 28
+      }
+    ]
+  },
+  "music_void_elegy": {
+    "sounds": [
+      {
+        "name": "secretfire:music/planet9_void_elegy",
+        "volume": 0.78,
+        "stream": true
+      }
+    ]
+  },
+  "music_magnetic_drift": {
+    "sounds": [
+      {
+        "name": "secretfire:music/planet9_magnetic_drift",
+        "volume": 0.78,
+        "stream": true
+      }
+    ]
+  },
+  "cosmic_swell": {
+    "subtitle": "subtitles.secretfire.cosmic_hum",
+    "sounds": [
+      {
+        "name": "secretfire:cosmic_swell",
+        "volume": 0.45,
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "menu_ambient": {
+    "sounds": [
+      {
+        "name": "secretfire:misc/menu_ambient",
+        "volume": 0.48,
+        "stream": true
+      }
+    ]
+  },
+  "lantern_crackle": {
+    "subtitle": "subtitles.secretfire.lantern_crackle",
+    "sounds": [
+      {
+        "name": "secretfire:misc/lantern_crackle",
+        "volume": 0.46,
+        "pitch": 1.0,
+        "weight": 3,
+        "attenuation_distance": 14
+      },
+      {
+        "name": "secretfire:misc/lantern_crackle",
+        "volume": 0.44,
+        "pitch": 0.95,
+        "weight": 2,
+        "attenuation_distance": 14
+      }
+    ]
+  },
+  "heavy_boot_impact": {
+    "subtitle": "subtitles.secretfire.heavy_boot_impact",
+    "sounds": [
+      {
+        "name": "secretfire:misc/heavy_boot_impact",
+        "volume": 0.70,
+        "pitch": 1.0,
+        "weight": 3,
+        "attenuation_distance": 28
+      },
+      {
+        "name": "secretfire:misc/heavy_boot_impact",
+        "volume": 0.68,
+        "pitch": 0.94,
+        "weight": 2,
+        "attenuation_distance": 28
+      },
+      {
+        "name": "secretfire:misc/heavy_boot_impact",
+        "volume": 0.68,
+        "pitch": 1.04,
+        "weight": 2,
+        "attenuation_distance": 28
+      }
+    ]
+  },
+  "seismic_hunter_click": {
+    "subtitle": "subtitles.secretfire.seismic_hunter_click",
+    "sounds": [
+      {
+        "name": "secretfire:seismic_hunter_click",
+        "volume": 0.64,
+        "pitch": 1.0,
+        "weight": 2,
+        "attenuation_distance": 28
+      },
+      {
+        "name": "secretfire:entity/stalker_click_1",
+        "volume": 0.64,
+        "pitch": 1.03,
+        "weight": 2,
+        "attenuation_distance": 28
+      },
+      {
+        "name": "secretfire:entity/stalker_click_2",
+        "volume": 0.62,
+        "pitch": 0.96,
+        "weight": 2,
+        "attenuation_distance": 28
+      },
+      {
+        "name": "secretfire:entity/stalker_click_3",
+        "volume": 0.64,
+        "pitch": 1.01,
+        "weight": 2,
+        "attenuation_distance": 28
+      }
+    ]
+  },
+  "crustacean_hiss": {
+    "subtitle": "subtitles.secretfire.crustacean_hiss",
+    "sounds": [
+      {
+        "name": "secretfire:crustacean_hiss",
+        "volume": 0.68,
+        "pitch": 1.0,
+        "weight": 3,
+        "attenuation_distance": 24
+      },
+      {
+        "name": "secretfire:entity/crustacean_warn_1",
+        "volume": 0.64,
+        "pitch": 0.96,
+        "weight": 1,
+        "attenuation_distance": 24
+      },
+      {
+        "name": "secretfire:entity/crustacean_warn_2",
+        "volume": 0.62,
+        "pitch": 1.04,
+        "weight": 1,
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "compass_pulse": {
+    "subtitle": "subtitles.secretfire.compass_pulse",
+    "sounds": [
+      {
+        "name": "secretfire:misc/compass_pulse",
+        "volume": 0.54,
+        "pitch": 1.0,
+        "weight": 3,
+        "attenuation_distance": 18
+      },
+      {
+        "name": "secretfire:misc/compass_pulse",
+        "volume": 0.52,
+        "pitch": 0.96,
+        "weight": 2,
+        "attenuation_distance": 18
+      }
+    ]
+  },
+  "sulfur_fissure": {
+    "subtitle": "subtitles.secretfire.sulfur_fissure",
+    "sounds": [
+      {
+        "name": "secretfire:misc/sulfur_fissure",
+        "volume": 0.44,
+        "pitch": 1.0,
+        "weight": 3,
+        "attenuation_distance": 22
+      },
+      {
+        "name": "secretfire:misc/sulfur_fissure",
+        "volume": 0.42,
+        "pitch": 0.95,
+        "weight": 2,
+        "attenuation_distance": 22
+      }
+    ]
+  },
+  "cryo_crystal_chime": {
+    "subtitle": "subtitles.secretfire.cryo_crystal_chime",
+    "sounds": [
+      {
+        "name": "secretfire:misc/cryo_crystal_chime",
+        "volume": 0.60,
+        "pitch": 1.0,
+        "weight": 3,
+        "attenuation_distance": 24
+      },
+      {
+        "name": "secretfire:misc/cryo_crystal_chime",
+        "volume": 0.58,
+        "pitch": 0.95,
+        "weight": 2,
+        "attenuation_distance": 24
+      },
+      {
+        "name": "secretfire:misc/cryo_crystal_chime",
+        "volume": 0.58,
+        "pitch": 1.06,
+        "weight": 2,
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "basalt_back_step": {
+    "subtitle": "subtitles.secretfire.basalt_back_step",
+    "sounds": [
+      {
+        "name": "secretfire:basalt_back_step",
+        "volume": 0.56,
+        "pitch": 1.0,
+        "weight": 3,
+        "attenuation_distance": 24
+      },
+      {
+        "name": "secretfire:basalt_back_step",
+        "volume": 0.54,
+        "pitch": 0.94,
+        "weight": 2,
+        "attenuation_distance": 24
+      },
+      {
+        "name": "secretfire:basalt_back_step",
+        "volume": 0.54,
+        "pitch": 1.05,
+        "weight": 2,
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "basalt_back_crunch": {
+    "subtitle": "subtitles.secretfire.basalt_back_crunch",
+    "sounds": [
+      {
+        "name": "secretfire:basalt_back_crunch",
+        "volume": 0.74,
+        "pitch": 1.0,
+        "weight": 3,
+        "attenuation_distance": 28
+      },
+      {
+        "name": "secretfire:basalt_back_crunch",
+        "volume": 0.72,
+        "pitch": 0.94,
+        "weight": 2,
+        "attenuation_distance": 28
+      }
+    ]
+  }
+}

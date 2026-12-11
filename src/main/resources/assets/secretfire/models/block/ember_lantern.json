@@ -1,0 +1,162 @@
+{
+  "credit": "Secret Fire Seyyar Fener — Chunky Obsidian & Brass 3D Block Model",
+  "textures": {
+    "frame": "secretfire:block/ember_lantern_frame",
+    "particle": "secretfire:block/ember_lantern_frame"
+  },
+  "elements": [
+    {
+      "name": "base_foot",
+      "from": [4, 0, 4],
+      "to": [12, 1.5, 12],
+      "faces": {
+        "north": { "uv": [0, 0, 8, 4], "texture": "#frame" },
+        "east":  { "uv": [0, 0, 8, 4], "texture": "#frame" },
+        "south": { "uv": [0, 0, 8, 4], "texture": "#frame" },
+        "west":  { "uv": [0, 0, 8, 4], "texture": "#frame" },
+        "up":    { "uv": [8, 12, 16, 16], "texture": "#frame" },
+        "down":  { "uv": [8, 12, 16, 16], "texture": "#frame" }
+      }
+    },
+    {
+      "name": "lower_gold_collar",
+      "from": [4.5, 1.5, 4.5],
+      "to": [11.5, 2.25, 11.5],
+      "faces": {
+        "north": { "uv": [0, 4, 8, 8], "texture": "#frame" },
+        "east":  { "uv": [0, 4, 8, 8], "texture": "#frame" },
+        "south": { "uv": [0, 4, 8, 8], "texture": "#frame" },
+        "west":  { "uv": [0, 4, 8, 8], "texture": "#frame" },
+        "up":    { "uv": [8, 4, 16, 8], "texture": "#frame" }
+      }
+    },
+    {
+      "name": "hearth_brazier",
+      "from": [5.5, 2.0, 5.5],
+      "to": [10.5, 2.5, 10.5],
+      "faces": {
+        "north": { "uv": [8, 4, 16, 8], "texture": "#frame" },
+        "east":  { "uv": [8, 4, 16, 8], "texture": "#frame" },
+        "south": { "uv": [8, 4, 16, 8], "texture": "#frame" },
+        "west":  { "uv": [8, 4, 16, 8], "texture": "#frame" },
+        "up":    { "uv": [0, 12, 8, 16], "texture": "#frame" }
+      }
+    },
+    {
+      "name": "pillar_nw",
+      "from": [4.5, 2.25, 4.5],
+      "to": [6, 9, 6],
+      "faces": {
+        "north": { "uv": [8, 0, 16, 4], "texture": "#frame" },
+        "east":  { "uv": [8, 0, 16, 4], "texture": "#frame" },
+        "south": { "uv": [8, 0, 16, 4], "texture": "#frame" },
+        "west":  { "uv": [8, 0, 16, 4], "texture": "#frame" }
+      }
+    },
+    {
+      "name": "pillar_ne",
+      "from": [10, 2.25, 4.5],
+      "to": [11.5, 9, 6],
+      "faces": {
+        "north": { "uv": [8, 0, 16, 4], "texture": "#frame" },
+        "east":  { "uv": [8, 0, 16, 4], "texture": "#frame" },
+        "south": { "uv": [8, 0, 16, 4], "texture": "#frame" },
+        "west":  { "uv": [8, 0, 16, 4], "texture": "#frame" }
+      }
+    },
+    {
+      "name": "pillar_sw",
+      "from": [4.5, 2.25, 10],
+      "to": [6, 9, 11.5],
+      "faces": {
+        "north": { "uv": [8, 0, 16, 4], "texture": "#frame" },
+        "east":  { "uv": [8, 0, 16, 4], "texture": "#frame" },
+        "south": { "uv": [8, 0, 16, 4], "texture": "#frame" },
+        "west":  { "uv": [8, 0, 16, 4], "texture": "#frame" }
+      }
+    },
+    {
+      "name": "pillar_se",
+      "from": [10, 2.25, 10],
+      "to": [11.5, 9, 11.5],
+      "faces": {
+        "north": { "uv": [8, 0, 16, 4], "texture": "#frame" },
+        "east":  { "uv": [8, 0, 16, 4], "texture": "#frame" },
+        "south": { "uv": [8, 0, 16, 4], "texture": "#frame" },
+        "west":  { "uv": [8, 0, 16, 4], "texture": "#frame" }
+      }
+    },
+    {
+      "name": "upper_hood_band",
+      "from": [4, 9, 4],
+      "to": [12, 10.5, 12],
+      "faces": {
+        "north": { "uv": [0, 8, 8, 12], "texture": "#frame" },
+        "east":  { "uv": [0, 8, 8, 12], "texture": "#frame" },
+        "south": { "uv": [0, 8, 8, 12], "texture": "#frame" },
+        "west":  { "uv": [0, 8, 8, 12], "texture": "#frame" },
+        "up":    { "uv": [8, 12, 16, 16], "texture": "#frame" },
+        "down":  { "uv": [0, 4, 8, 8], "texture": "#frame" }
+      }
+    },
+    {
+      "name": "upper_gold_collar",
+      "from": [5, 10.5, 5],
+      "to": [11, 11.25, 11],
+      "faces": {
+        "north": { "uv": [8, 4, 16, 8], "texture": "#frame" },
+        "east":  { "uv": [8, 4, 16, 8], "texture": "#frame" },
+        "south": { "uv": [8, 4, 16, 8], "texture": "#frame" },
+        "west":  { "uv": [8, 4, 16, 8], "texture": "#frame" },
+        "up":    { "uv": [8, 4, 16, 8], "texture": "#frame" }
+      }
+    },
+    {
+      "name": "crown_cap",
+      "from": [5.5, 11.25, 5.5],
+      "to": [10.5, 12.5, 10.5],
+      "faces": {
+        "north": { "uv": [0, 0, 8, 4], "texture": "#frame" },
+        "east":  { "uv": [0, 0, 8, 4], "texture": "#frame" },
+        "south": { "uv": [0, 0, 8, 4], "texture": "#frame" },
+        "west":  { "uv": [0, 0, 8, 4], "texture": "#frame" },
+        "up":    { "uv": [8, 12, 16, 16], "texture": "#frame" }
+      }
+    },
+    {
+      "name": "handle_lug_left",
+      "from": [6.5, 12.5, 7.25],
+      "to": [7.5, 14.5, 8.75],
+      "faces": {
+        "north": { "uv": [8, 4, 16, 8], "texture": "#frame" },
+        "east":  { "uv": [8, 4, 16, 8], "texture": "#frame" },
+        "south": { "uv": [8, 4, 16, 8], "texture": "#frame" },
+        "west":  { "uv": [8, 4, 16, 8], "texture": "#frame" }
+      }
+    },
+    {
+      "name": "handle_lug_right",
+      "from": [8.5, 12.5, 7.25],
+      "to": [9.5, 14.5, 8.75],
+      "faces": {
+        "north": { "uv": [8, 4, 16, 8], "texture": "#frame" },
+        "east":  { "uv": [8, 4, 16, 8], "texture": "#frame" },
+        "south": { "uv": [8, 4, 16, 8], "texture": "#frame" },
+        "west":  { "uv": [8, 4, 16, 8], "texture": "#frame" }
+      }
+    },
+    {
+      "name": "handle_top_bail",
+      "from": [6.5, 14.5, 7.25],
+      "to": [9.5, 15.5, 8.75],
+      "faces": {
+        "north": { "uv": [0, 4, 8, 8], "texture": "#frame" },
+        "east":  { "uv": [0, 4, 8, 8], "texture": "#frame" },
+        "south": { "uv": [0, 4, 8, 8], "texture": "#frame" },
+        "west":  { "uv": [0, 4, 8, 8], "texture": "#frame" },
+        "up":    { "uv": [8, 4, 16, 8], "texture": "#frame" },
+        "down":  { "uv": [8, 4, 16, 8], "texture": "#frame" }
+      }
+    }
+  ]
+}

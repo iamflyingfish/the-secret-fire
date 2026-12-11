@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "secretfire:ancient_fire_altar",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 84192731,
+    "spacing": 24,
+    "separation": 10
+  }
+}

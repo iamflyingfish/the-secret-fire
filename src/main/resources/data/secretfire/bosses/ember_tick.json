@@ -1,0 +1,34 @@
+{
+  "id": "ember_tick",
+  "stats": {
+    "max_health": 14.0,
+    "move_speed": 0.31,
+    "turn_rate_deg": 28.0,
+    "front_armor_reduction": 0.0,
+    "exposed_weakspot_multiplier": 1.5,
+    "footstep_sound": "secretfire:tick_chitter",
+    "footstep_frames": [3, 11],
+    "shockwave_radius": 2.0
+  },
+  "attacks": [
+    {
+      "id": "thermal_leap",
+      "animation": "latch",
+      "duration_ticks": 21,
+      "windup_end": 10,
+      "strike_start": 11,
+      "strike_end": 17,
+      "forward_impulse": 0.66,
+      "hitbox_bone": "proboscis",
+      "hitbox_radius": 0.85,
+      "damage_multiplier": 1.0,
+      "camera_shake": 0.16,
+      "trail_color": "#F59E0B",
+      "on_hit_next": "",
+      "on_miss_recovery_ticks": 10,
+      "windup_sound": "secretfire:tick_wake",
+      "strike_sound": "secretfire:tick_latch",
+      "weakspot_hit_sound": "secretfire:cryo_crystal_chime"
+    }
+  ]
+}

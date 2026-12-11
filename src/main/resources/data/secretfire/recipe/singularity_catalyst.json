@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " S ",
+    "TAT",
+    " H "
+  ],
+  "key": {
+    "S": "secretfire:star_iron_ingot",
+    "T": "secretfire:thermonite_crystal",
+    "A": "secretfire:geothermal_core",
+    "H": "secretfire:thermal_stabilizer"
+  },
+  "result": {
+    "count": 1,
+    "id": "secretfire:singularity_catalyst"
+  }
+}

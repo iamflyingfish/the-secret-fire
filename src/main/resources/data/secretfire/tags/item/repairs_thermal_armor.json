@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "secretfire:pyrite_ingot",
+    "secretfire:iron_sulfide_plate",
+    "secretfire:iridium_fragment",
+    "secretfire:acoustic_chitin"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "secretfire:common": {
+    "initializer": "com.secretfire.compat.wthit.SecretFireWthitCommonPlugin",
+    "side": "common"
+  },
+  "secretfire:client": {
+    "initializer": "com.secretfire.compat.wthit.SecretFireWthitClientPlugin",
+    "side": "client"
+  }
+}

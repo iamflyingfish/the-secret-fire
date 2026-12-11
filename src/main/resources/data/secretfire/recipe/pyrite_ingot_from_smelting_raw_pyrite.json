@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "cookingtime": 200,
+  "experience": 0.8,
+  "ingredient": "secretfire:raw_pyrite",
+  "result": {
+    "id": "secretfire:pyrite_ingot"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "basalt_back",
+  "stats": {
+    "max_health": 56.0,
+    "move_speed": 0.24,
+    "turn_rate_deg": 6.0,
+    "front_armor_reduction": 0.58,
+    "exposed_weakspot_multiplier": 1.85,
+    "footstep_sound": "secretfire:basalt_back_step",
+    "footstep_frames": [5, 17],
+    "shockwave_radius": 4.2
+  },
+  "attacks": [
+    {
+      "id": "tremor_slam",
+      "animation": "tremor_slam",
+      "duration_ticks": 32,
+      "windup_end": 14,
+      "strike_start": 15,
+      "strike_end": 20,
+      "forward_impulse": 0.0,
+      "hitbox_bone": "torso",
+      "hitbox_radius": 1.85,
+      "damage_multiplier": 1.0,
+      "camera_shake": 0.48,
+      "trail_color": "#EA580C",
+      "on_hit_next": "",
+      "on_miss_recovery_ticks": 18,
+      "windup_sound": "secretfire:basalt_back_crunch",
+      "strike_sound": "secretfire:tectonic_slam",
+      "weakspot_hit_sound": "secretfire:cryo_crystal_chime",
+      "shockwave_radius": 4.4
+    },
+    {
+      "id": "ram_charge",
+      "animation": "ram_charge",
+      "duration_ticks": 48,
+      "windup_end": 14,
+      "strike_start": 15,
+      "strike_end": 30,
+      "forward_impulse": 0.56,
+      "hitbox_bone": "head",
+      "hitbox_radius": 1.10,
+      "damage_multiplier": 1.05,
+      "camera_shake": 0.42,
+      "trail_color": "#F59E0B",
+      "on_hit_next": "",
+      "on_miss_recovery_ticks": 18,
+      "windup_sound": "secretfire:basalt_back_crunch",
+      "strike_sound": "secretfire:basalt_back_crunch",
+      "weakspot_hit_sound": "secretfire:cryo_crystal_chime"
+    }
+  ]
+}

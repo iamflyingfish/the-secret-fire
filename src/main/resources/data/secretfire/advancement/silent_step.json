@@ -1,0 +1,26 @@
+{
+  "parent": "secretfire:deep_geothermal",
+  "display": {
+    "icon": {
+      "id": "secretfire:acoustic_chitin"
+    },
+    "title": {
+      "translate": "advancements.secretfire.silent_step.title"
+    },
+    "description": {
+      "translate": "advancements.secretfire.silent_step.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "unlocked": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 50
+  }
+}

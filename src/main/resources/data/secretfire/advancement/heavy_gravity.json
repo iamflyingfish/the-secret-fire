@@ -1,0 +1,26 @@
+{
+  "parent": "secretfire:induction_shaft",
+  "display": {
+    "icon": {
+      "id": "secretfire:kinetic_boots"
+    },
+    "title": {
+      "translate": "advancements.secretfire.heavy_gravity.title"
+    },
+    "description": {
+      "translate": "advancements.secretfire.heavy_gravity.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "unlocked": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 55
+  }
+}

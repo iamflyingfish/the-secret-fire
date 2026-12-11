@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "secretfire:item/ember_knight_spawn_egg"
+  }
+}

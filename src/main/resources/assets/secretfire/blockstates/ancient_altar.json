@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "lit=false": {
+      "model": "secretfire:block/ancient_altar"
+    },
+    "lit=true": {
+      "model": "secretfire:block/ancient_altar_lit"
+    }
+  }
+}

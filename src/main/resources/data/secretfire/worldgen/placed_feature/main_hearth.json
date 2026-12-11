@@ -1,0 +1,8 @@
+{
+  "feature": "secretfire:main_hearth",
+  "placement": [
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+    "attributes":  {
+                       "minecraft:audio/background_music":  {
+                                                                "default":  {
+                                                                                "max_delay":  4200,
+                                                                                "min_delay":  1600,
+                                                                                "sound":  "secretfire:music_void_elegy"
+                                                                            }
+                                                            },
+                       "minecraft:visual/ambient_particles":  [
+                                                                  {
+                                                                      "particle":  {
+                                                                                       "type":  "minecraft:white_ash"
+                                                                                   },
+                                                                      "probability":  0.009
+                                                                  },
+                                                                  {
+                                                                      "particle":  {
+                                                                                       "type":  "minecraft:ash"
+                                                                                   },
+                                                                      "probability":  0.006
+                                                                  }
+                                                              ],
+                       "minecraft:visual/fog_color":  "#262A32",
+                       "minecraft:visual/sky_color":  "#111419"
+                   },
+    "carvers":  "minecraft:cave",
+    "downfall":  0.0,
+    "effects":  {
+                    "water_color":  "#16202B"
+                },
+    "features":  [
+                     [
+
+                     ],
+                     [
+
+                     ],
+                     [
+
+                     ],
+                     [
+
+                     ],
+                     [
+                         "secretfire:dead_earth_surface_details",
+                         "secretfire:ruined_causeway",
+                         "secretfire:sunken_observatory",
+                         "secretfire:buried_foundry",
+                         "secretfire:orbital_probe_wreck",
+                         "secretfire:subterranean_bunker",
+                         "secretfire:abandoned_mine_shaft_p9",
+                         "secretfire:sealed_subterranean_outpost",
+                         "secretfire:cryo_icicle_patch"
+                     ],
+                     [
+
+                     ],
+                     [
+                         "secretfire:upper_frozen_methane_vein",
+                         "secretfire:upper_cosmic_ice_vein",
+                         "secretfire:dead_earth_meteorite_ore",
+                         "secretfire:carbon_chondrite_ore",
+                         "secretfire:dead_earth_fissure_vein",
+                         "secretfire:pyrite_ore",
+                         "secretfire:thermonite_ore",
+                         "secretfire:sulfur_deposit",
+                         "secretfire:deep_geothermal_pocket"
+                     ],
+                     [
+                         "secretfire:geothermal_vent"
+                     ],
+                     [
+
+                     ],
+                     [
+
+                     ],
+                     [
+
+                     ]
+                 ],
+    "has_precipitation":  false,
+    "spawn_costs":  {
+                        "secretfire:basalt_back":  {
+                                                       "energy_budget":  0.14,
+                                                       "charge":  0.9
+                                                   },
+                        "secretfire:ember_tick":  {
+                                                      "energy_budget":  0.12,
+                                                      "charge":  0.5
+                                                  },
+                        "secretfire:seismic_hunter":  {
+                                                          "energy_budget":  0.12,
+                                                          "charge":  0.8
+                                                      }
+                    },
+    "spawners":  {
+                     "ambient":  [
+
+                                 ],
+                     "axolotls":  [
+
+                                  ],
+                     "creature":  [
+
+                                  ],
+                     "misc":  [
+
+                              ],
+                     "monster":  [
+                                     {
+                                         "type":  "secretfire:basalt_back",
+                                         "maxCount":  1,
+                                         "minCount":  1,
+                                         "weight":  12
+                                     },
+                                     {
+                                         "type":  "secretfire:ember_tick",
+                                         "maxCount":  2,
+                                         "minCount":  1,
+                                         "weight":  14
+                                     },
+                                     {
+                                         "type":  "secretfire:seismic_hunter",
+                                         "maxCount":  1,
+                                         "minCount":  1,
+                                         "weight":  8
+                                     }
+                                 ],
+                     "underground_water_creature":  [
+
+                                                    ],
+                     "water_ambient":  [
+
+                                       ],
+                     "water_creature":  [
+
+                                        ]
+                 },
+    "temperature":  0.05
+}

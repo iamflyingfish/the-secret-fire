@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "id": "secretfire:ember_codex"
+    },
+    "title": {
+      "translate": "advancements.secretfire.root.title"
+    },
+    "description": {
+      "translate": "advancements.secretfire.root.description"
+    },
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false,
+    "background": "secretfire:block/frozen_basalt_regolith"
+  },
+  "criteria": {
+    "unlocked": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

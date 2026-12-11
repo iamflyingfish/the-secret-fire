@@ -1,0 +1,26 @@
+{
+  "parent": "secretfire:engineer_journal",
+  "display": {
+    "icon": {
+      "id": "secretfire:engineer_journal"
+    },
+    "title": {
+      "translate": "advancements.secretfire.journal_awakened.title"
+    },
+    "description": {
+      "translate": "advancements.secretfire.journal_awakened.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "unlocked": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 65
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "parent": "secretfire:item/ember_lantern_empty",
+  "ambientocclusion": false,
+  "textures": {
+    "frame": "secretfire:block/ember_lantern_frame",
+    "particle": "secretfire:block/ember_lantern_frame",
+    "core": "secretfire:block/ember_lantern_core_high"
+  },
+  "elements": [
+    {
+      "name": "gui_wick_ember_bed",
+      "from": [6.75, 2.15, 6.75],
+      "to": [9.25, 2.70, 9.25],
+      "shade": false,
+      "light_emission": 14,
+      "faces": {
+        "north": {"uv": [0.5, 12.5, 7.5, 15.5], "texture": "#frame"},
+        "east": {"uv": [0.5, 12.5, 7.5, 15.5], "texture": "#frame"},
+        "south": {"uv": [0.5, 12.5, 7.5, 15.5], "texture": "#frame"},
+        "west": {"uv": [0.5, 12.5, 7.5, 15.5], "texture": "#frame"},
+        "up": {"uv": [0.5, 12.5, 7.5, 15.5], "texture": "#frame"}
+      }
+    },
+    {
+      "name": "gui_flame_cross_a",
+      "from": [6.0, 2.55, 8.0],
+      "to": [10.0, 8.15, 8.0],
+      "rotation": {"origin": [8, 5.2, 8], "axis": "y", "angle": 45},
+      "shade": false,
+      "light_emission": 15,
+      "faces": {
+        "north": {"uv": [0, 0, 16, 16], "texture": "#core"},
+        "south": {"uv": [0, 0, 16, 16], "texture": "#core"}
+      }
+    },
+    {
+      "name": "gui_flame_cross_b",
+      "from": [6.0, 2.55, 8.0],
+      "to": [10.0, 8.15, 8.0],
+      "rotation": {"origin": [8, 5.2, 8], "axis": "y", "angle": -45},
+      "shade": false,
+      "light_emission": 15,
+      "faces": {
+        "north": {"uv": [0, 0, 16, 16], "texture": "#core"},
+        "south": {"uv": [0, 0, 16, 16], "texture": "#core"}
+      }
+    }
+  ]
+}

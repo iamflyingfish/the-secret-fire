@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "lit=false,insulated=false": { "model": "secretfire:block/field_heater" },
+    "lit=false,insulated=true": { "model": "secretfire:block/field_heater" },
+    "lit=true,insulated=false": { "model": "secretfire:block/field_heater_lit" },
+    "lit=true,insulated=true": { "model": "secretfire:block/field_heater_lit" }
+  }
+}

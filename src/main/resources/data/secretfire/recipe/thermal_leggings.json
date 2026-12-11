@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "PIP",
+    "C C",
+    "P P"
+  ],
+  "key": {
+    "P": "secretfire:pyrite_ingot",
+    "I": "secretfire:iron_sulfide_plate",
+    "C": "secretfire:acoustic_chitin"
+  },
+  "result": {
+    "count": 1,
+    "id": "secretfire:thermal_leggings"
+  }
+}

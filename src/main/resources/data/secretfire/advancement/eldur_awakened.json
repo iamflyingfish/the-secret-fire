@@ -1,0 +1,26 @@
+{
+  "parent": "secretfire:awakened_hearth",
+  "display": {
+    "icon": {
+      "id": "secretfire:commander_insignia"
+    },
+    "title": {
+      "translate": "advancements.secretfire.eldur_awakened.title"
+    },
+    "description": {
+      "translate": "advancements.secretfire.eldur_awakened.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "unlocked": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 500
+  }
+}

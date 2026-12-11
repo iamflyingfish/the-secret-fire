@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "B",
+    "C",
+    "B"
+  ],
+  "key": {
+    "B": "secretfire:basalt_alloy_bricks",
+    "C": "secretfire:cosmic_ice_shard"
+  },
+  "result": {
+    "id": "secretfire:chiseled_cryo_monolith",
+    "count": 2
+  }
+}

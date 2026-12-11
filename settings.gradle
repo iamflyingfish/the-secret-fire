@@ -1,0 +1,28 @@
+pluginManagement {
+	repositories {
+		mavenLocal()
+		mavenCentral()
+		gradlePluginPortal()
+		maven {
+			name = 'Fabric'
+			url = 'https://maven.fabricmc.net/'
+		}
+		maven {
+			name = 'Kikugie Releases'
+			url = 'https://maven.kikugie.dev/releases'
+		}
+	}
+}
+
+plugins {
+	id 'dev.kikugie.stonecutter' version '0.10.1'
+}
+
+rootProject.name = 'secretfire'
+
+stonecutter {
+	create(rootProject) {
+		versions('26.1', '26.2', '26.3')
+		vcsVersion = '26.3'
+	}
+}

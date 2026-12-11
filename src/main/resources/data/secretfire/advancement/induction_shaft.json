@@ -1,0 +1,26 @@
+{
+  "parent": "secretfire:journal_awakened",
+  "display": {
+    "icon": {
+      "id": "secretfire:ancient_altar"
+    },
+    "title": {
+      "translate": "advancements.secretfire.induction_shaft.title"
+    },
+    "description": {
+      "translate": "advancements.secretfire.induction_shaft.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "unlocked": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 90
+  }
+}

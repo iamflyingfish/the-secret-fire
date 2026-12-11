@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "BB",
+    "MC"
+  ],
+  "key": {
+    "B": "minecraft:blackstone",
+    "M": "secretfire:meteoric_carbon",
+    "C": "minecraft:basalt"
+  },
+  "result": {
+    "id": "secretfire:basalt_alloy_bricks",
+    "count": 4
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:display_context",
+    "cases": [
+      {
+        "when": "gui",
+        "model": {
+          "type": "minecraft:range_dispatch",
+          "property": "minecraft:custom_model_data",
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "secretfire:item/ember_lantern_gui_empty"
+          },
+          "entries": [
+            {
+              "threshold": 1.0,
+              "model": { "type": "minecraft:model", "model": "secretfire:item/ember_lantern_gui_low" }
+            },
+            {
+              "threshold": 34.0,
+              "model": { "type": "minecraft:model", "model": "secretfire:item/ember_lantern_gui_mid" }
+            },
+            {
+              "threshold": 67.0,
+              "model": { "type": "minecraft:model", "model": "secretfire:item/ember_lantern_gui_high" }
+            }
+          ]
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:range_dispatch",
+      "property": "minecraft:custom_model_data",
+      "fallback": {
+        "type": "minecraft:model",
+        "model": "secretfire:item/ember_lantern_empty"
+      },
+      "entries": [
+        {
+          "threshold": 1.0,
+          "model": {
+            "type": "minecraft:composite",
+            "models": [
+              {
+                "type": "minecraft:model",
+                "model": "secretfire:item/ember_lantern_lit_frame"
+              },
+              {
+                "type": "minecraft:special",
+                "base": "secretfire:item/ember_lantern_lit_frame",
+                "model": {
+                  "type": "secretfire:ember_lantern_flame"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

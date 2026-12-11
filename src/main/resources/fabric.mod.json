@@ -1,0 +1,43 @@
+{
+	"schemaVersion": 1,
+	"id": "secretfire",
+	"version": "${version}",
+	"name": "The Secret Fire",
+	"description": "Follow a fallen star to the frozen rim of Planet Nine. Tend portable hearths, uncover ancient tablets, and face the Watchmen.",
+	"authors": [
+		"Metehan"
+	],
+	"license": "MIT",
+	"icon": "assets/secretfire/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.secretfire.SecretFireMod"
+		],
+		"client": [
+			"com.secretfire.client.SecretFireClient"
+		],
+		"jei_mod_plugin": [
+			"com.secretfire.compat.jei.SecretFireJeiPlugin"
+		],
+		"emi": [
+			"com.secretfire.compat.emi.SecretFireEmiPlugin"
+		],
+		"jade": [
+			"com.secretfire.compat.jade.SecretFireJadePlugin"
+		],
+		"modmenu": [
+			"com.secretfire.compat.modmenu.SecretFireModMenuIntegration"
+		]
+	},
+	"mixins": [
+		"secretfire.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=${loader_version}",
+		"minecraft": "${minecraft_dep}",
+		"java": ">=25",
+		"fabric-api": "${fabric_api_dep}",
+		"geckolib": "${geckolib_dep}"
+	}
+}

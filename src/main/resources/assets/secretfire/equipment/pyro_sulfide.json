@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "secretfire:pyro_sulfide"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "secretfire:pyro_sulfide"
+      }
+    ]
+  }
+}

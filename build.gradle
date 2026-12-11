@@ -1,0 +1,176 @@
+plugins {
+	id 'dev.kikugie.stonecutter'
+	id 'net.fabricmc.fabric-loom'
+	id 'maven-publish'
+}
+
+version = "${mod_version}+${minecraft_version}"
+group = project.group
+
+base {
+	archivesName = 'secretfire'
+}
+
+repositories {
+	maven {
+		name = 'GeckoLib'
+		url = 'https://dl.cloudsmith.io/public/geckolib3/geckolib/maven/'
+		content {
+			includeGroup 'com.geckolib'
+		}
+	}
+	maven {
+		name = 'Modrinth'
+		url = 'https://api.modrinth.com/maven'
+		content {
+			includeGroup 'maven.modrinth'
+		}
+	}
+}
+
+sourceSets {
+	emiStub
+	modmenuStub
+}
+
+configurations {
+	emiStubCompileClasspath.extendsFrom(compileClasspath)
+	modmenuStubCompileClasspath.extendsFrom(compileClasspath)
+}
+
+loom {
+	mods {
+		"secretfire" {
+			sourceSet sourceSets.main
+		}
+	}
+}
+
+dependencies {
+	minecraft "com.mojang:minecraft:${project.minecraft_version}"
+	implementation "net.fabricmc:fabric-loader:${project.loader_version}"
+	implementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
+	implementation "com.geckolib:${project.geckolib_artifact}:${project.geckolib_version}"
+	include "com.geckolib:${project.geckolib_artifact}:${project.geckolib_version}"
+
+	// Optional modpack integrations (compile-time only, zero hard runtime dependency)
+	compileOnly "maven.modrinth:jei:${project.jei_version}"
+	compileOnly "maven.modrinth:jade:${project.jade_version}"
+	compileOnly "maven.modrinth:wthit:${project.wthit_version}"
+}
+
+tasks.named('compileJava').configure {
+	dependsOn tasks.named('emiStubClasses')
+	dependsOn tasks.named('modmenuStubClasses')
+	classpath += sourceSets.emiStub.output
+	classpath += sourceSets.modmenuStub.output
+}
+
+processResources {
+	dependsOn rootProject.tasks.named('buildRustCore')
+
+	def modVer = project.version
+	def mcDep = project.minecraft_dep
+	def loaderVer = project.loader_version
+	def fapiDep = project.fabric_api_dep
+	def geckoDep = project.geckolib_dep
+	inputs.property "version", modVer
+	inputs.property "minecraft_dep", mcDep
+	inputs.property "loader_version", loaderVer
+	inputs.property "fabric_api_dep", fapiDep
+	inputs.property "geckolib_dep", geckoDep
+
+	if (stonecutter.eval(stonecutter.current.version, "<26.3")) {
+		inputs.property "stonecutter_version", stonecutter.current.version
+		// Exclude 26.3-only schemas (worldgen, loot_table, advancement) and overlay version-compatible equivalents
+		def pre26_3Dir = rootProject.file('versions/pre26_3/resources').toPath().toAbsolutePath().normalize()
+		def pre26_2Dir = rootProject.file('versions/pre26_2/resources').toPath().toAbsolutePath().normalize()
+		def isPre26_2 = stonecutter.eval(stonecutter.current.version, "<26.2")
+		exclude 'data/secretfire/worldgen/feature/**'
+		exclude 'data/secretfire/worldgen/material_rule/**'
+		exclude { details ->
+			if (details.isDirectory()) {
+				return false
+			}
+			def p = details.path
+			def filePath = details.file.toPath().toAbsolutePath().normalize()
+			if (p.startsWith('data/secretfire/worldgen/biome/')
+					|| p.startsWith('data/secretfire/worldgen/noise_settings/')
+					|| p.startsWith('data/secretfire/dimension_type/')) {
+				return !filePath.startsWith(pre26_3Dir)
+			}
+			if (isPre26_2 && !filePath.startsWith(pre26_2Dir)
+					&& java.nio.file.Files.exists(pre26_2Dir.resolve(p))) {
+				return true
+			}
+			if (!filePath.startsWith(pre26_3Dir) && !filePath.startsWith(pre26_2Dir)
+					&& java.nio.file.Files.exists(pre26_3Dir.resolve(p))) {
+				return true
+			}
+			return false
+		}
+		from(rootProject.file('versions/pre26_3/resources')) {
+			into ''
+		}
+		if (isPre26_2) {
+			from(rootProject.file('versions/pre26_2/resources')) {
+				into ''
+			}
+		}
+		filesMatching(['assets/secretfire/shaders/core/*.vsh', 'assets/secretfire/shaders/core/*.fsh']) {
+			filter { String line ->
+				if (line ==~ /^\s*#extension\s+GL_ARB_separate_shader_objects\b.*/) {
+					return ''
+				}
+				String out = line.replaceFirst(/^(\s*)#include\s+<([^>]+)>/, '$1#moj_import <$2>')
+				out = out.replaceFirst(/^\s*layout\s*\(\s*location\s*=\s*\d+\s*\)\s+/, '')
+				return out
+			}
+		}
+		duplicatesStrategy = DuplicatesStrategy.INCLUDE
+	}
+
+	filesMatching("fabric.mod.json") {
+		expand(
+			"version": modVer,
+			"minecraft_dep": mcDep,
+			"loader_version": loaderVer,
+			"fabric_api_dep": fapiDep,
+			"geckolib_dep": geckoDep
+		)
+	}
+}
+
+tasks.withType(JavaCompile).configureEach {
+	it.options.release = 25
+}
+
+java {
+	withSourcesJar()
+	sourceCompatibility = JavaVersion.VERSION_25
+	targetCompatibility = JavaVersion.VERSION_25
+}
+
+tasks.named('sourcesJar', Jar).configure {
+	exclude 'fabric.mod.json'
+	exclude 'secretfire.mixins.json'
+	duplicatesStrategy = DuplicatesStrategy.EXCLUDE
+}
+
+tasks.named('test', Test).configure {
+	workingDir = rootProject.projectDir
+	failOnNoDiscoveredTests = false
+}
+
+def verifyOptimizations = tasks.register('verifyOptimizations', JavaExec) {
+	group = 'verification'
+	description = 'Verifies Rust JNI parity, pure-Java fallbacks, spatial hash grid, and 16x16 terrain cache.'
+	dependsOn tasks.named('testClasses'), tasks.named('processResources')
+	workingDir = rootProject.projectDir
+	classpath = sourceSets.test.runtimeClasspath
+	mainClass = 'com.secretfire.worldgen.OptimizationVerificationTest'
+}
+
+tasks.named('check').configure {
+	dependsOn verifyOptimizations
+}

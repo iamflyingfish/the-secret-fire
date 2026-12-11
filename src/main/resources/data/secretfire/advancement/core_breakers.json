@@ -1,0 +1,26 @@
+{
+  "parent": "secretfire:first_watchman",
+  "display": {
+    "icon": {
+      "id": "secretfire:thermic_cutter"
+    },
+    "title": {
+      "translate": "advancements.secretfire.core_breakers.title"
+    },
+    "description": {
+      "translate": "advancements.secretfire.core_breakers.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "unlocked": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 95
+  }
+}

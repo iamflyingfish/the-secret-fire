@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    " S ",
+    "ITI",
+    " S "
+  ],
+  "key": {
+    "S": "secretfire:iron_sulfide_plate",
+    "I": "secretfire:iridium_fragment",
+    "T": "secretfire:thermonite_crystal"
+  },
+  "result": {
+    "id": "secretfire:thermonite_beacon_lamp",
+    "count": 2
+  }
+}

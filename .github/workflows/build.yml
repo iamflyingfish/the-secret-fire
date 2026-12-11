@@ -1,0 +1,68 @@
+name: Build & Verify Secret Fire
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    tags:
+      - 'v*'
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: Build Fabric (26.1 / 26.2 / 26.3) + Rust Core
+    runs-on: windows-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Rust toolchain (stable)
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Test and build Rust native core
+        shell: pwsh
+        run: |
+          cargo test --manifest-path rust-core/Cargo.toml
+          cargo build --manifest-path rust-core/Cargo.toml --release
+          New-Item -ItemType Directory -Force -Path "src/main/resources/natives/windows-x86_64" | Out-Null
+          Copy-Item -Force "rust-core/target/release/secret_fire_core.dll" "src/main/resources/natives/windows-x86_64/secret_fire_core.dll"
+
+      - name: Set up Java 25 (Temurin)
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '25'
+          cache: gradle
+
+      - name: Build and verify all Fabric targets (26.1, 26.2, 26.3)
+        shell: bash
+        run: |
+          chmod +x gradlew
+          ./gradlew verifyAllVersions buildAllJars --no-daemon
+
+      - name: Generate SHA-256 checksums
+        shell: pwsh
+        run: |
+          $jars = Get-ChildItem -Path "build/libs" -Filter "*.jar" | Sort-Object Name
+          if (-not $jars) {
+            throw "No JAR artifacts found in build/libs"
+          }
+          $lines = foreach ($jar in $jars) {
+            $hash = (Get-FileHash -Path $jar.FullName -Algorithm SHA256).Hash.ToLowerInvariant()
+            "$hash  $($jar.Name)"
+          }
+          $lines | Set-Content -Path "build/libs/SHA256SUMS.txt" -Encoding UTF8
+          Get-Content "build/libs/SHA256SUMS.txt"
+
+      - name: Upload Fabric JARs and SHA-256 checksums
+        uses: actions/upload-artifact@v4
+        with:
+          name: secretfire-fabric-26.1-26.2-26.3
+          path: |
+            build/libs/*.jar
+            build/libs/SHA256SUMS.txt
+          if-no-files-found: error

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    " P ",
+    "PIP",
+    " P "
+  ],
+  "key": {
+    "P": "secretfire:iron_sulfide_plate",
+    "I": "secretfire:iridium_fragment"
+  },
+  "result": {
+    "count": 4,
+    "id": "secretfire:plated_iridium_panel"
+  }
+}
